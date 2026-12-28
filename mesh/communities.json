@@ -1,0 +1,507 @@
+[
+ {
+  "id": "lindon-19",
+  "name": "Lindon 19th Ward",
+  "region": "Lindon, Utah",
+  "tags": [
+   "ward",
+   "lindon",
+   "utah county",
+   "church",
+   "block captains",
+   "emergency"
+  ],
+  "summary": "Ward channels for testing, emergencies and block captains.",
+  "about": "Off-grid messaging for the Lindon 19th Ward. An everyday ward channel for testing and staying in touch, an emergency channel kept clear for real emergencies, and a private channel for block captains, so the ward can reach each other if cell service or power goes down.",
+  "devices": [
+   {
+    "name": "Heltec V3",
+    "role": "Starter node",
+    "why": "Cheap and common. Built-in screen and Bluetooth. Good first radio for a household.",
+    "url": "https://mwmesh.com/devices.html"
+   },
+   {
+    "name": "WisMesh Pocket",
+    "role": "Pocket node",
+    "why": "Credit-card size with a built-in battery and e-ink screen. Easy to carry or keep in a go-bag.",
+    "url": "https://mwmesh.com/devices.html"
+   },
+   {
+    "name": "Wio Tracker L1 Pro",
+    "role": "Block captain node",
+    "why": "Built-in GPS, screen and battery. Ready to use out of the box.",
+    "url": "https://mwmesh.com/devices.html"
+   },
+   {
+    "name": "LilyGo T-Deck Plus",
+    "role": "No-phone option",
+    "why": "Full keyboard and touchscreen. Sends and reads messages without a phone.",
+    "url": "https://mwmesh.com/devices.html"
+   },
+   {
+    "name": "WisMesh Repeater Mini",
+    "role": "Repeater",
+    "why": "Sits in a high spot and passes messages along for everyone. Needs steady power (USB-C or solar).",
+    "url": "https://mwmesh.com/devices.html",
+    "type": "repeater"
+   },
+   {
+    "name": "SenseCAP Solar Node P1",
+    "role": "Repeater",
+    "type": "repeater",
+    "why": "Solar powered and weatherproof. Built for outdoors on a roof or pole.",
+    "url": "https://mwmesh.com/devices.html"
+   }
+  ],
+  "deviceNotes": [
+   "Buy the US 915 MHz version of any radio.",
+   "Add a tuned 915 MHz antenna for better range, especially on a repeater.",
+   "Every device on mwmesh.com's list works with MeshCore."
+  ],
+  "steps": [
+   {
+    "title": "Get a radio",
+    "text": "Pick a device from the list above, under \"Devices\", then \"Radios\"."
+   },
+   {
+    "title": "Flash MeshCore",
+    "text": "Install the firmware from Chrome or Edge.",
+    "url": "https://mwmesh.com/flash.html",
+    "label": "Open the flasher"
+   },
+   {
+    "title": "Install the companion app",
+    "text": "Get the MeshCore app for Android or iPhone, or use the web app in Chrome or Edge. Pair it with your radio by Bluetooth, or by USB on a computer.",
+    "url": "https://app.meshcore.nz/",
+    "label": "Open the web app"
+   },
+   {
+    "title": "Apply the network settings",
+    "text": "Use the Configurator, or enter the radio settings below by hand. They must match or you will hear nothing.",
+    "url": "https://mwmesh.com/settings.html",
+    "label": "Network settings"
+   },
+   {
+    "title": "Name your node",
+    "text": "Keep it short (about 12 characters). Suggested format: Name-L19, such as Mike-L19."
+   },
+   {
+    "title": "Send a test",
+    "text": "Join the #test channel and send a message to confirm you are on the mesh."
+   },
+   {
+    "title": "Add the ward channels",
+    "text": "Unlock the channel info above with the ward access code. Then add each channel in the app. Test on L19 Ward, not on L19 Emergency."
+   }
+  ],
+  "radio": [
+   {
+    "label": "Frequency",
+    "value": "910.525 MHz"
+   },
+   {
+    "label": "Bandwidth",
+    "value": "62.5 kHz"
+   },
+   {
+    "label": "Spreading factor",
+    "value": "SF7"
+   },
+   {
+    "label": "Coding rate",
+    "value": "CR5 (4/5)"
+   },
+   {
+    "label": "TX power",
+    "value": "22 dBm"
+   },
+   {
+    "label": "Path hash size",
+    "value": "2 bytes (firmware 1.14 or newer)"
+   }
+  ],
+  "repeaters": [
+   "Repeaters need firmware 1.14 or newer to pass 2-byte messages.",
+   "Put repeaters high with a clear view. Use steady power (USB or solar).",
+   "Set the correct time on every repeater.",
+   "Ward repeaters: none listed yet. Add locations here when they go up."
+  ],
+  "helpers": [
+   {
+    "name": "Spencer Killian",
+    "role": "Admin",
+    "email": "spencerok@gmail.com"
+   }
+  ],
+  "links": [
+   {
+    "label": "mwmesh.com",
+    "url": "https://mwmesh.com/"
+   },
+   {
+    "label": "Network map",
+    "url": "https://map.mwmesh.com"
+   },
+   {
+    "label": "Discord",
+    "url": "https://discord.gg/qmeeRPkq3g"
+   }
+  ],
+  "antennas": [
+   {
+    "name": "muzi works 915 MHz Whip Antenna (17 cm)",
+    "role": "Whip antenna",
+    "price": "About $12.90",
+    "why": "Made for 915 MHz LoRa. A simple step up from a small stock antenna. Check that the connector fits your radio before you buy.",
+    "url": "https://www.amazon.com/dp/B0D7D6866W",
+    "label": "View on Amazon"
+   }
+  ],
+  "antennaNotes": [
+   "Always attach the antenna before you power on a radio. Transmitting without one can damage it.",
+   "Higher is better. Keep the antenna up and clear of metal."
+  ],
+  "lock": {
+   "iter": 600000,
+   "salt": "TO1i//PbdmHojKWrY+dJSg==",
+   "iv": "kODCNWvkXkKHOYzJ",
+   "ct": "lH7J7wuQrJgvNtFnZtvxjsqE+AwFbeEQcrjSFCf8HKhytBgZSHAr5zY/jqe5MUn15NT3JsqqdhTR20bHnQhjRfcRSJs3JZBsDvkPjAHz1WYCDP9J0u8nYZA3mzJorWjzQCS7lemlbGlU0SmaJJ9LizG/KCaqdgsb2uLb7hkeI+1MmGtonGBdpMGx1VdHSTKTiiGJdvWz7mIJBS84JrvTCIA5WL0AThCsbNZM3apzMBFC0clW2L+xrgpCEmMG+4+su3yLi7quwnu0MryMf9k5FlBRXBgRTOzothmyGhOkZR9I5/HQM43H6PNaO/Uit0Ew4IIXD4LXZQiCR0y5DkBPfs+f6t9/5DvjdXCo4thiFcIchRgyCSMJ+e4ih3EzCksuilNvbzUxCgkS28zxzT+7QgWgYl9296x2Pc97LGsKRmBXiEmv3sju3JjI5XdQk9B8+t/OOwghgRYrFhfAUP1yX3+2C8HeUIhPzB8cL60ub/+1VD8fgNnaQ77QpedTEhnPvnscWuxlXBlnobKObs0vTcd0ULwwLkgjjAs0KNLQPs5TlJIiAAwmID0lLwqk5MHJdws95JF5AUyn+kgEuuc3WU1MHr041/mhrrbYVsA5PoM6WrYiWEqF+UqT/ZxDcEZtqws4cwfB+e0JkaV9JuhB+8/xs3/15vMTfCCBPrmt8jdHeqyBIw8kPPtToo67akU2/CggC27P7xsufqa8oPXCyQrRx5/9RUfXs0fcCLD8WpNxVoQT245R8w75VZyyKv2YU2E="
+  }
+ },
+ {
+  "id": "killian-family",
+  "name": "Killian Family",
+  "region": "Utah",
+  "tags": [
+   "family",
+   "killian",
+   "private"
+  ],
+  "summary": "Family channel for staying in touch off the grid.",
+  "about": "A private family channel so we can reach each other if cell service or power goes down, and for everyday family chat and radio tests.",
+  "devices": [
+   {
+    "name": "Heltec V3",
+    "role": "Starter node",
+    "why": "Cheap and common. Built-in screen and Bluetooth. Good first radio for a household.",
+    "url": "https://mwmesh.com/devices.html"
+   },
+   {
+    "name": "WisMesh Pocket",
+    "role": "Pocket node",
+    "why": "Credit-card size with a built-in battery and e-ink screen. Easy to carry or keep in a go-bag.",
+    "url": "https://mwmesh.com/devices.html"
+   },
+   {
+    "name": "Wio Tracker L1 Pro",
+    "role": "Block captain node",
+    "why": "Built-in GPS, screen and battery. Ready to use out of the box.",
+    "url": "https://mwmesh.com/devices.html"
+   },
+   {
+    "name": "LilyGo T-Deck Plus",
+    "role": "No-phone option",
+    "why": "Full keyboard and touchscreen. Sends and reads messages without a phone.",
+    "url": "https://mwmesh.com/devices.html"
+   },
+   {
+    "name": "WisMesh Repeater Mini",
+    "role": "Repeater",
+    "why": "Sits in a high spot and passes messages along for everyone. Needs steady power (USB-C or solar).",
+    "url": "https://mwmesh.com/devices.html",
+    "type": "repeater"
+   },
+   {
+    "name": "SenseCAP Solar Node P1",
+    "role": "Repeater",
+    "type": "repeater",
+    "why": "Solar powered and weatherproof. Built for outdoors on a roof or pole.",
+    "url": "https://mwmesh.com/devices.html"
+   }
+  ],
+  "deviceNotes": [
+   "Buy the US 915 MHz version of any radio.",
+   "Add a tuned 915 MHz antenna for better range, especially on a repeater.",
+   "Every device on mwmesh.com's list works with MeshCore."
+  ],
+  "steps": [
+   {
+    "title": "Get a radio",
+    "text": "Pick a device from the list above, under \"Devices\", then \"Radios\"."
+   },
+   {
+    "title": "Flash MeshCore",
+    "text": "Install the firmware from Chrome or Edge.",
+    "url": "https://mwmesh.com/flash.html",
+    "label": "Open the flasher"
+   },
+   {
+    "title": "Install the companion app",
+    "text": "Get the MeshCore app for Android or iPhone, or use the web app in Chrome or Edge. Pair it with your radio by Bluetooth, or by USB on a computer.",
+    "url": "https://app.meshcore.nz/",
+    "label": "Open the web app"
+   },
+   {
+    "title": "Apply the network settings",
+    "text": "Use the Configurator, or enter the radio settings below by hand. They must match or you will hear nothing.",
+    "url": "https://mwmesh.com/settings.html",
+    "label": "Network settings"
+   },
+   {
+    "title": "Name your node",
+    "text": "Keep it short (about 12 characters). Suggested format: Name-L19, such as Mike-L19."
+   },
+   {
+    "title": "Send a test",
+    "text": "Join the #test channel and send a message to confirm you are on the mesh."
+   },
+   {
+    "title": "Add the family channel",
+    "text": "Unlock the channel info above with the family access code. Then add the channel in the app."
+   }
+  ],
+  "radio": [
+   {
+    "label": "Frequency",
+    "value": "910.525 MHz"
+   },
+   {
+    "label": "Bandwidth",
+    "value": "62.5 kHz"
+   },
+   {
+    "label": "Spreading factor",
+    "value": "SF7"
+   },
+   {
+    "label": "Coding rate",
+    "value": "CR5 (4/5)"
+   },
+   {
+    "label": "TX power",
+    "value": "22 dBm"
+   },
+   {
+    "label": "Path hash size",
+    "value": "2 bytes (firmware 1.14 or newer)"
+   }
+  ],
+  "repeaters": [
+   "Repeaters need firmware 1.14 or newer to pass 2-byte messages.",
+   "Put repeaters high with a clear view. Use steady power (USB or solar).",
+   "Set the correct time on every repeater.",
+   "Ward repeaters: none listed yet. Add locations here when they go up."
+  ],
+  "helpers": [
+   {
+    "name": "Spencer",
+    "role": "Admin"
+   },
+   {
+    "name": "Richard",
+    "role": "Admin Helper"
+   }
+  ],
+  "links": [
+   {
+    "label": "mwmesh.com",
+    "url": "https://mwmesh.com/"
+   },
+   {
+    "label": "Network map",
+    "url": "https://map.mwmesh.com"
+   },
+   {
+    "label": "Discord",
+    "url": "https://discord.gg/qmeeRPkq3g"
+   }
+  ],
+  "antennas": [
+   {
+    "name": "muzi works 915 MHz Whip Antenna (17 cm)",
+    "role": "Whip antenna",
+    "price": "About $12.90",
+    "why": "Made for 915 MHz LoRa. A simple step up from a small stock antenna. Check that the connector fits your radio before you buy.",
+    "url": "https://www.amazon.com/dp/B0D7D6866W",
+    "label": "View on Amazon"
+   }
+  ],
+  "antennaNotes": [
+   "Always attach the antenna before you power on a radio. Transmitting without one can damage it.",
+   "Higher is better. Keep the antenna up and clear of metal."
+  ],
+  "lock": {
+   "iter": 600000,
+   "salt": "TkGwA/5QHf1uNPCDWt3KLQ==",
+   "iv": "K/EcDp0JFhUc+5Zb",
+   "ct": "A67U8FgG0g5/4ztp1md2blQecHyqIqct17i5tzno9tT1pedztZc1+zJT1S4nmDTUnNnyr0HZyO+J1VRRHFrueKYdhg3npSC3dnak71zFVkwi6tZgoeApJtIrbXwOdzvV4MAstGKmeElWZMQWcOlWjL7+V8iHWgYb2VDOYVdMfeYFx0mR+ls1Q5PyJJc+WZUxt2qqd7nmW+sBVnixxlvhySPv38gQPLJKsx1271fllIC6xC+Q9i3WpPJQ/yDLC6Ythvw5nkQoN042smQyjJT852vJ9auNzPywnm2PT6DpT948MisDja7rtG/c+DdHuAJyVfALVs1mS2ffD0UTal+UW+eXaVBLGDW6vKA/p3JRk5m9MVgQBpJiHlrVEPj9dLKLwPcvIDOMgpMIihnfci4GHbR6JKPuwCPZPMKhYh7PIK92fxZ8lZKagN8e0V1OvhMvQG9Ns/4LBdxGjgVGb3RaWBDEkGb7qBId6RsSBgnySsCJn+jc5Tt5P6oEBVKxxwmKal1S7qDwqwVFEK2RydO+1/PVVN/WWp8kOm+loW1A9z0GMF2Wq2i01ShJMOiAkECeZ2fBLPkmPro+h2M/ZYS/HXyWnTF3DKr6jf2jAzOstF3q9tPKcs61B5xa66fkLcA1/8wrRkSHwrxw8ugJ5ZlDykt/8OkrdSRxkA=="
+  }
+ },
+ {
+  "id": "copperview-4",
+  "name": "Copperview 4th Ward",
+  "region": "Riverton, Utah",
+  "tags": [
+   "ward",
+   "riverton",
+   "salt lake county",
+   "church",
+   "emergency"
+  ],
+  "summary": "Ward mesh group for Riverton, Utah.",
+  "about": "Off-grid messaging for the Copperview 4th Ward in Riverton, Utah, so the ward can reach each other if cell service or power goes down.",
+  "devices": [
+   {
+    "name": "Heltec V3",
+    "role": "Starter node",
+    "why": "Cheap and common. Built-in screen and Bluetooth. Good first radio for a household.",
+    "url": "https://mwmesh.com/devices.html"
+   },
+   {
+    "name": "WisMesh Pocket",
+    "role": "Pocket node",
+    "why": "Credit-card size with a built-in battery and e-ink screen. Easy to carry or keep in a go-bag.",
+    "url": "https://mwmesh.com/devices.html"
+   },
+   {
+    "name": "Wio Tracker L1 Pro",
+    "role": "Block captain node",
+    "why": "Built-in GPS, screen and battery. Ready to use out of the box.",
+    "url": "https://mwmesh.com/devices.html"
+   },
+   {
+    "name": "LilyGo T-Deck Plus",
+    "role": "No-phone option",
+    "why": "Full keyboard and touchscreen. Sends and reads messages without a phone.",
+    "url": "https://mwmesh.com/devices.html"
+   },
+   {
+    "name": "WisMesh Repeater Mini",
+    "role": "Repeater",
+    "why": "Sits in a high spot and passes messages along for everyone. Needs steady power (USB-C or solar).",
+    "url": "https://mwmesh.com/devices.html",
+    "type": "repeater"
+   },
+   {
+    "name": "SenseCAP Solar Node P1",
+    "role": "Repeater",
+    "type": "repeater",
+    "why": "Solar powered and weatherproof. Built for outdoors on a roof or pole.",
+    "url": "https://mwmesh.com/devices.html"
+   }
+  ],
+  "deviceNotes": [
+   "Buy the US 915 MHz version of any radio.",
+   "Add a tuned 915 MHz antenna for better range, especially on a repeater.",
+   "Every device on mwmesh.com's list works with MeshCore."
+  ],
+  "steps": [
+   {
+    "title": "Get a radio",
+    "text": "Pick a device from the list above, under \"Devices\", then \"Radios\"."
+   },
+   {
+    "title": "Flash MeshCore",
+    "text": "Install the firmware from Chrome or Edge.",
+    "url": "https://mwmesh.com/flash.html",
+    "label": "Open the flasher"
+   },
+   {
+    "title": "Install the companion app",
+    "text": "Get the MeshCore app for Android or iPhone, or use the web app in Chrome or Edge. Pair it with your radio by Bluetooth, or by USB on a computer.",
+    "url": "https://app.meshcore.nz/",
+    "label": "Open the web app"
+   },
+   {
+    "title": "Apply the network settings",
+    "text": "Use the Configurator, or enter the radio settings below by hand. They must match or you will hear nothing.",
+    "url": "https://mwmesh.com/settings.html",
+    "label": "Network settings"
+   },
+   {
+    "title": "Name your node",
+    "text": "Keep it short (about 12 characters). Suggested format: Name-L19, such as Mike-L19."
+   },
+   {
+    "title": "Send a test",
+    "text": "Join the #test channel and send a message to confirm you are on the mesh."
+   },
+   {
+    "title": "Add the ward channels",
+    "text": "When channels are listed above, unlock them with the ward access code and add each one in the app."
+   }
+  ],
+  "radio": [
+   {
+    "label": "Frequency",
+    "value": "910.525 MHz"
+   },
+   {
+    "label": "Bandwidth",
+    "value": "62.5 kHz"
+   },
+   {
+    "label": "Spreading factor",
+    "value": "SF7"
+   },
+   {
+    "label": "Coding rate",
+    "value": "CR5 (4/5)"
+   },
+   {
+    "label": "TX power",
+    "value": "22 dBm"
+   },
+   {
+    "label": "Path hash size",
+    "value": "2 bytes (firmware 1.14 or newer)"
+   }
+  ],
+  "repeaters": [
+   "Repeaters need firmware 1.14 or newer to pass 2-byte messages.",
+   "Put repeaters high with a clear view. Use steady power (USB or solar).",
+   "Set the correct time on every repeater.",
+   "Ward repeaters: none listed yet. Add locations here when they go up."
+  ],
+  "helpers": [
+   {
+    "name": "Richard Killian",
+    "role": "Admin"
+   }
+  ],
+  "links": [
+   {
+    "label": "mwmesh.com",
+    "url": "https://mwmesh.com/"
+   },
+   {
+    "label": "Network map",
+    "url": "https://map.mwmesh.com"
+   },
+   {
+    "label": "Discord",
+    "url": "https://discord.gg/qmeeRPkq3g"
+   }
+  ],
+  "antennas": [
+   {
+    "name": "muzi works 915 MHz Whip Antenna (17 cm)",
+    "role": "Whip antenna",
+    "price": "About $12.90",
+    "why": "Made for 915 MHz LoRa. A simple step up from a small stock antenna. Check that the connector fits your radio before you buy.",
+    "url": "https://www.amazon.com/dp/B0D7D6866W",
+    "label": "View on Amazon"
+   }
+  ],
+  "antennaNotes": [
+   "Always attach the antenna before you power on a radio. Transmitting without one can damage it.",
+   "Higher is better. Keep the antenna up and clear of metal."
+  ],
+  "lock": {
+   "iter": 600000,
+   "salt": "7pF0y7z7MWPETqH3lHARvw==",
+   "iv": "XNyXaPHRXtcgTI2G",
+   "ct": "nRVfbWTTtRUaTlPV1QT4ChawefAhWVsn9PVuJe1aFrqDmnFbV5aZUHxkeRjYCnCxPATnLhNBRvpoW/86hSZvtaIos8h518//ak+oP9Clxh+qjVmUWMk2djXUxykBp/KddIMrW9KoGLjj/HVuST8zPcCXX1/5ESgIuTc70lbuj9fxiYYE1pUurtuAGkIa9UpykBGHm2XHG0Vfkp/aByRP+Z5EtA7zGoqzHwS41CH1zTRiLrGkiMrOF/E6MLlOUnZ0GCJr2FPonMzL2OI2WUGbI36tw7XuOLFpy6qKwQ6tcFa4n1jqUOmMaY2uJtSKQfdYZmWOXHDxdHXPXT5YbUJ6WWFHlLI8aaJxHfk8gsPS5KTcnAv9TBRvGyWtbBfkRt3PMTie5g+yaPHjeuHHoFD3dac85WGi1kZX8iLpoGg03piIQltxPBw3ICyUfEtK3jU+30uwWdRX3+qK3mFxJjT3CCbT3LKG/Ew5QgK1vZN1qW0joc31Zpy/IGC2AyBt2Jfi5Fwngobt/6nc79ICgeuJUfPFt0LMDs6Kf4uI4EVA6plt/mNQTndoqVrQ/r2fhKbWpVVtmPVqV/gPF3N2LHgLBAlZvGKttDFWDdijz65rRZm/lZGFUEsHHmRvjsNJh98oeZ0aX4zhq4UlzC4QJgZlLvSae2uhHnruKtykS1/RaUQk71//A4TsCVPWLQGhneKEjb+vu0SRSmabTSI="
+  }
+ }
+]
