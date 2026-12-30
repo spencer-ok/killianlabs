@@ -56,6 +56,7 @@ section.blk{padding:40px 0}
 <ul class="navbar-nav me-auto mt-2 mt-md-0" id="tabs">
 <li class="nav-item"><a class="nav-link" href="#home" data-tab="home">What is Mesh?</a></li>
 <li class="nav-item"><a class="nav-link" href="#start" data-tab="start">Getting Started</a></li>
+<li class="nav-item"><a class="nav-link" href="#tips" data-tab="tips">Pro Tips</a></li>
 <li class="nav-item"><a class="nav-link" href="#groups" data-tab="groups">Groups</a></li>
 </ul>
 <div class="d-flex flex-column flex-md-row gap-2 my-2 my-md-0">
@@ -175,37 +176,40 @@ section.blk{padding:40px 0}
 <p class="small text-secondary mb-0">Wi-Fi support depends on your radio and firmware. In the web flasher, look for a Wi-Fi build for your board. If you do not see one, use Bluetooth or USB. Check with your Group Admin before you flash a Wi-Fi build.</p>
 </div></div>
 
-<h2 class="fw-bold mt-5 mb-1" id="channels"><i class="bi bi-chat-dots text-success me-2"></i>Types of channels</h2>
-<p class="text-secondary mb-3">MeshCore has three ways to organize group chats. Choose the one that matches who should see your messages:</p>
-<div class="row g-3 mb-3">
-<div class="col-md-4"><div class="card hcard"><div class="card-body">
-<h5 class="mb-2"><i class="bi bi-globe text-success me-2"></i>Public channel</h5>
-<p class="small mb-0">Built in by default with a shared, well-known key. Everyone on the local mesh can read and reply here. Best for general hellos and checking local activity.</p>
-</div></div></div>
-<div class="col-md-4"><div class="card hcard"><div class="card-body">
-<h5 class="mb-2"><i class="bi bi-hash text-success me-2"></i>Hashtag (<code>#</code>) channels</h5>
-<p class="small mb-0">Open topic or area rooms—like <code>#test</code>. The app turns the name into a key automatically (via SHA-256), so anyone who types the same name joins the same room. <strong>Functionally public</strong>: never share private info here.</p>
-</div></div></div>
-<div class="col-md-4"><div class="card hcard"><div class="card-body">
-<h5 class="mb-2"><i class="bi bi-lock text-success me-2"></i>Private channels</h5>
-<p class="small mb-0">Encrypted with a random 32-character hex secret key or QR code—like the locked channels inside your <strong>Groups</strong> tab. Best for family, neighborhood, or group coordination.</p>
-</div></div></div>
-</div>
-
-<div class="card border-0 shadow-sm mb-3" style="border-left:4px solid #1b6b4a!important;background:#f4fbf7"><div class="card-body">
-<h5 class="fw-bold mb-2" style="color:#1b6b4a"><i class="bi bi-terminal me-2"></i>Try it: join <code>#test</code></h5>
-<ol class="small mb-2">
-<li>Open the MeshCore app while connected to your radio.</li>
-<li>Tap the menu (<strong>⋮</strong>) → <strong>Add Channel</strong> (or <strong>Manage channels</strong>).</li>
-<li>Choose <strong>Join a Hashtag Channel</strong>.</li>
-<li>Type <code>#test</code> and tap <strong>Join Channel</strong>, then send a brief test message to confirm you're getting out without cluttering the main Public channel.</li>
-</ol>
-<p class="small text-secondary mb-0">More channel &amp; setup details: <a href="https://mwmesh.com/setup.html" target="_blank" rel="noopener">MountainWest Mesh Setup</a> · <a href="https://mwmesh.com/settings.html" target="_blank" rel="noopener">Regional Settings</a> · <a href="https://meshcore.io/" target="_blank" rel="noopener">meshcore.io</a></p>
+<div class="alert alert-warning mt-3"><i class="bi bi-lightbulb me-1"></i><b>Tip:</b> Height helps most. Put the antenna high and clear. Repeaters on ridges extend everyone's reach.</div>
+<div class="card mt-3 border-0 shadow-sm" style="border-left:4px solid #1b6b4a!important;background:#f4fbf7"><div class="card-body d-flex justify-content-between align-items-center flex-wrap gap-2">
+<div><h5 class="mb-1" style="color:#1b6b4a"><i class="bi bi-lightbulb me-2"></i>Channels, notifications &amp; testing tools</h5><span class="text-secondary">Learn Public / <code>#</code> / Private channels, the ~350-contact limit, and Ping / Trace Path.</span></div>
+<a class="btn btn-outline-success" href="#tips"><i class="bi bi-arrow-right me-1"></i>Open Pro Tips</a>
 </div></div>
+<div class="card mt-3"><div class="card-body d-flex justify-content-between align-items-center flex-wrap gap-2">
+<div><h5 class="mb-1"><i class="bi bi-people text-success me-2"></i>Already part of a group?</h5><span class="text-secondary">Find your group for device picks, setup steps and channels.</span></div>
+<a class="btn btn-success" href="#groups"><i class="bi bi-search me-1"></i>Find your group</a>
+</div></div>
+</div></section>
 
-<h2 class="fw-bold mt-5 mb-1" id="tips"><i class="bi bi-lightbulb text-success me-2"></i>MeshCore pro tips</h2>
-<p class="text-secondary mb-3">Real-world tips from MeshCore users—especially helpful for keeping smaller, lower-cost radios from filling up or buzzing non-stop:</p>
-<div class="row g-3 mb-3">
+<section class="blk bg-light"><div class="container">
+<h2 class="fw-bold mb-3">Links</h2>
+<div class="row g-3">
+<div class="col-md-4"><a class="btn btn-outline-success w-100" href="https://mwmesh.com/" target="_blank" rel="noopener"><i class="bi bi-house me-1"></i>mwmesh.com</a></div>
+<div class="col-md-4"><a class="btn btn-outline-success w-100" href="https://map.mwmesh.com" target="_blank" rel="noopener"><i class="bi bi-map me-1"></i>Network map</a></div>
+<div class="col-md-4"><a class="btn btn-outline-success w-100" href="https://chat.mwmesh.com/repeaters.html" target="_blank" rel="noopener"><i class="bi bi-reception-4 me-1"></i>Repeaters</a></div>
+</div>
+<p class="text-secondary mt-4 mb-0">Covered cities include Salt Lake City, Provo, Ogden, Logan, St. George, Las Vegas, Boise, Twin Falls, Pocatello, Idaho Falls, Rock Springs and Jackson Hole.</p>
+</div></section>
+</main>
+
+<!-- PAGE 3: PRO TIPS -->
+<main id="page-tips" class="hidden">
+<header class="hero2"><div class="container">
+<span class="chip"><i class="bi bi-lightbulb"></i>Real-world MeshCore tips</span>
+<h2 class="hero2-title">Pro Tips &amp; Tools</h2>
+<p class="sub mt-2 mb-0">Keep your radio quiet, protect limited device memory, organize your channels, and test your signal without cluttering public chats.</p>
+</div></header>
+
+<section class="blk"><div class="container">
+<h2 class="fw-bold mb-1"><i class="bi bi-bell text-success me-2"></i>Notifications &amp; Contact Management</h2>
+<p class="text-secondary mb-3">Especially helpful on smaller, lower-cost MeshCore radios where onboard memory is limited:</p>
+<div class="row g-3 mb-4">
 <div class="col-md-6"><div class="card hcard"><div class="card-body">
 <h6 class="fw-bold text-success mb-2"><i class="bi bi-bell me-1"></i>Notifications &amp; noise control</h6>
 <ul class="small mb-0">
@@ -224,21 +228,81 @@ section.blk{padding:40px 0}
 </div></div></div>
 </div>
 
-<div class="card border-0 shadow-sm mb-3"><div class="card-body">
-<h6 class="fw-bold text-success mb-2"><i class="bi bi-tools me-1"></i>Hardware &amp; setup essentials</h6>
-<ul class="small mb-0">
-<li class="mb-1"><strong>Attach the antenna first:</strong> Never power on a LoRa radio without its 915 MHz antenna screwed on—powering up without one can damage the radio chip.</li>
-<li class="mb-1"><strong>Blank contact list at first?</strong> MeshCore stays quiet by default. Send a manual <strong>Advert</strong> in the app to announce yourself to nearby nodes.</li>
-<li><strong>Headless Bluetooth PIN:</strong> Boards without a screen usually use <code>123456</code> as the default pairing PIN. Always use the <strong>MeshCore</strong> app (not Meshtastic).</li>
-</ul>
-</div></div>
+<h2 class="fw-bold mb-1" id="channels"><i class="bi bi-chat-dots text-success me-2"></i>Types of channels</h2>
+<p class="text-secondary mb-3">MeshCore has three ways to organize group chats. Choose the one that matches who should see your messages:</p>
+<div class="row g-3 mb-4">
+<div class="col-md-4"><div class="card hcard"><div class="card-body">
+<h5 class="mb-2"><i class="bi bi-globe text-success me-2"></i>Public channel</h5>
+<p class="small mb-0">Built in by default with a shared, well-known key. Everyone on the local mesh can read and reply here. Best for general hellos and checking local activity.</p>
+</div></div></div>
+<div class="col-md-4"><div class="card hcard"><div class="card-body">
+<h5 class="mb-2"><i class="bi bi-hash text-success me-2"></i>Hashtag (<code>#</code>) channels</h5>
+<p class="small mb-0">Open topic or area rooms—like <code>#test</code>. The app turns the name into a key automatically (via SHA-256), so anyone who types the same name joins the same room. <strong>Functionally public</strong>: never share private info here.</p>
+</div></div></div>
+<div class="col-md-4"><div class="card hcard"><div class="card-body">
+<h5 class="mb-2"><i class="bi bi-lock text-success me-2"></i>Private channels</h5>
+<p class="small mb-0">Encrypted with a random 32-character hex secret key or QR code—like the locked channels inside your <strong>Groups</strong> tab. Best for family, neighborhood, or group coordination.</p>
+</div></div></div>
+</div>
 
-<div class="card border-0 shadow-sm mb-3" style="border-left:4px solid #1b6b4a!important;background:#f4fbf7"><div class="card-body">
-<h6 class="fw-bold mb-2" style="color:#1b6b4a"><i class="bi bi-signpost-split me-2"></i>Testing your signal: Ping &amp; Trace Path</h6>
-<p class="small mb-2">MeshCore has two handy diagnostic tools to check your link without spamming a group channel:</p>
+<h2 class="fw-bold mb-1"><i class="bi bi-list-check text-success me-2"></i>Step-by-step "Try it" guides</h2>
+<p class="text-secondary mb-3">Quick walkthroughs for the most common MeshCore tasks:</p>
+<div class="row g-3 mb-4">
+<div class="col-md-6"><div class="card hcard border-0 shadow-sm" style="border-left:4px solid #1b6b4a!important;background:#f4fbf7"><div class="card-body">
+<h5 class="fw-bold mb-2" style="color:#1b6b4a"><i class="bi bi-bell-slash me-2"></i>Control notifications (global &amp; per-channel)</h5>
+<p class="small mb-1"><strong>Global defaults:</strong></p>
+<ol class="small mb-2">
+<li>Open the MeshCore app → <strong>Settings → Notifications</strong>.</li>
+<li>Set your baseline alerts for DMs, channels, and system events. <em>(Android keeps a quiet background service alert so Bluetooth stays connected.)</em></li>
+</ol>
+<p class="small mb-1"><strong>Per-channel mute (keep <code>@mentions</code>):</strong></p>
+<ol class="small mb-0">
+<li>Open a busy channel (like Public) → tap the channel header or settings menu.</li>
+<li>Select <strong>Mute</strong> (choose 1 hour, 1 week, or indefinitely).</li>
+<li>Turn on <strong>Still alert on @mentions</strong> so direct callouts still buzz your phone.</li>
+</ol>
+</div></div></div>
+
+<div class="col-md-6"><div class="card hcard border-0 shadow-sm" style="border-left:4px solid #1b6b4a!important;background:#f4fbf7"><div class="card-body">
+<h5 class="fw-bold mb-2" style="color:#1b6b4a"><i class="bi bi-terminal me-2"></i>Join a hashtag channel (<code>#test</code>)</h5>
+<ol class="small mb-2">
+<li>Open the MeshCore app while connected to your radio.</li>
+<li>Tap the menu (<strong>⋮</strong>) → <strong>Add Channel</strong> (or <strong>Manage channels</strong>).</li>
+<li>Choose <strong>Join a Hashtag Channel</strong>.</li>
+<li>Type <code>#test</code> and tap <strong>Join Channel</strong>, then send a brief test message to confirm you're getting out without cluttering the main Public channel.</li>
+</ol>
+<p class="small text-secondary mb-0">More info: <a href="https://mwmesh.com/setup.html" target="_blank" rel="noopener">MountainWest Mesh Setup</a> · <a href="https://mwmesh.com/settings.html" target="_blank" rel="noopener">Regional Settings</a> · <a href="https://meshcore.io/" target="_blank" rel="noopener">meshcore.io</a></p>
+</div></div></div>
+
+<div class="col-md-6"><div class="card hcard border-0 shadow-sm" style="border-left:4px solid #1b6b4a!important;background:#f4fbf7"><div class="card-body">
+<h5 class="fw-bold mb-2" style="color:#1b6b4a"><i class="bi bi-person-plus me-2"></i>Add a contact manually</h5>
+<ol class="small mb-2">
+<li>Go to the <strong>Contacts</strong> tab at the bottom of the app.</li>
+<li>Tap the menu (<strong>⋮</strong>) in the top-right → <strong>Add Contact</strong>.</li>
+<li>Pick <strong>Scan QR Code</strong> (or import a saved QR image from your gallery / paste their key).</li>
+<li>Point your camera at the other person's Contact QR code to save them.</li>
+</ol>
+<p class="small text-secondary mb-0">Tip: Both people should add each other for reliable DMs—and mark family or group admins as <strong>Favorites</strong> so they aren't purged at the ~350-contact limit.</p>
+</div></div></div>
+
+<div class="col-md-6"><div class="card hcard border-0 shadow-sm" style="border-left:4px solid #1b6b4a!important;background:#f4fbf7"><div class="card-body">
+<h5 class="fw-bold mb-2" style="color:#1b6b4a"><i class="bi bi-shield-lock me-2"></i>Add a private channel</h5>
+<ol class="small mb-2">
+<li>Go to the <strong>Channels</strong> tab at the bottom of the app.</li>
+<li>Tap the <strong>+</strong> button to add/join a channel.</li>
+<li>Choose <strong>Scan a QR Code</strong> (<code>meshcore://channel/add?...</code>)—or enter the exact channel <strong>name</strong> and <strong>32-character hex secret key</strong> from your group admin.</li>
+<li>Save to add the encrypted group chat to your radio.</li>
+</ol>
+<p class="small text-secondary mb-0">Already part of a group? Open the <a href="#groups"><strong>Groups</strong></a> tab to grab your group's private channel keys and QR codes.</p>
+</div></div></div>
+</div>
+
+<h2 class="fw-bold mb-1"><i class="bi bi-signpost-split text-success me-2"></i>Testing your signal: Ping &amp; Trace Path</h2>
+<p class="text-secondary mb-3">Check your link cleanly without spamming a group channel:</p>
+<div class="card border-0 shadow-sm mb-4" style="border-left:4px solid #1b6b4a!important;background:#f4fbf7"><div class="card-body">
 <ul class="small mb-2">
-<li class="mb-1"><strong>Direct Ping (quick check):</strong> Add a nearby repeater to your contacts, long-press it, and tap <strong>Ping</strong>. You get two SNR readings: <strong>"There"</strong> (how cleanly the repeater heard you) and <strong>"Back"</strong> (how cleanly you heard its reply). Great for verifying a local direct link.</li>
-<li><strong>Trace Path (multi-hop <code>traceroute</code>):</strong> If a repeater sits behind another node, a direct ping will time out. Go to menu (<strong>⋮</strong>) → <strong>Tools → Trace Path</strong> (<em>Manual</em> or <em>Using Map</em>) to map the outbound and return hops and see SNR at each leg.</li>
+<li class="mb-2"><strong>Easiest way — Ping (Zero Hop) from Map View:</strong> Open the <strong>Map View</strong> in the app to see nearby repeaters, tap a repeater on the map, and run <strong>Ping (Zero Hop)</strong>. You'll get an instant read on your direct connectivity with two SNR numbers: <strong>"There"</strong> (how cleanly the repeater heard you) and <strong>"Back"</strong> (how cleanly you heard its reply).</li>
+<li><strong>Trace Path (multi-hop <code>traceroute</code>):</strong> If a repeater sits behind another node, a zero-hop ping will time out. Go to menu (<strong>⋮</strong>) → <strong>Tools → Trace Path</strong> (<em>Manual</em> or <em>Using Map</em>) to map outbound and return hops and inspect SNR at each leg.</li>
 </ul>
 <div class="row g-2 small mb-2">
 <div class="col-md-4"><div class="p-2 bg-white rounded-2 border h-100"><strong class="text-success">+5 to +15 dB</strong><br>Strong, clean signal—good to go.</div></div>
@@ -248,25 +312,18 @@ section.blk{padding:40px 0}
 <p class="small text-secondary mb-0"><strong>About path hashes:</strong> Repeaters appear as short hex IDs instead of full names to save airtime. On busy meshes like MountainWest Mesh, <strong>2-byte path hashes</strong> (4 hex digits) help prevent two repeaters from sharing the same short ID.</p>
 </div></div>
 
-<div class="alert alert-warning mt-3"><i class="bi bi-lightbulb me-1"></i><b>Tip:</b> Height helps most. Put the antenna high and clear. Repeaters on ridges extend everyone's reach.</div>
-<div class="card mt-3"><div class="card-body d-flex justify-content-between align-items-center flex-wrap gap-2">
-<div><h5 class="mb-1"><i class="bi bi-people text-success me-2"></i>Already part of a group?</h5><span class="text-secondary">Find your group for device picks, setup steps and channels.</span></div>
-<a class="btn btn-success" href="#groups"><i class="bi bi-search me-1"></i>Find your group</a>
+<div class="card border-0 shadow-sm"><div class="card-body">
+<h6 class="fw-bold text-success mb-2"><i class="bi bi-tools me-1"></i>Hardware &amp; setup essentials</h6>
+<ul class="small mb-0">
+<li class="mb-1"><strong>Attach the antenna first:</strong> Never power on a LoRa radio without its 915 MHz antenna screwed on—powering up without one can damage the radio chip.</li>
+<li class="mb-1"><strong>Blank contact list at first?</strong> MeshCore stays quiet by default. Send a manual <strong>Advert</strong> in the app to announce yourself to nearby nodes.</li>
+<li><strong>Headless Bluetooth PIN:</strong> Boards without a screen usually use <code>123456</code> as the default pairing PIN. Always use the <strong>MeshCore</strong> app (not Meshtastic).</li>
+</ul>
 </div></div>
-</div></section>
-
-<section class="blk bg-light"><div class="container">
-<h2 class="fw-bold mb-3">Links</h2>
-<div class="row g-3">
-<div class="col-md-4"><a class="btn btn-outline-success w-100" href="https://mwmesh.com/" target="_blank" rel="noopener"><i class="bi bi-house me-1"></i>mwmesh.com</a></div>
-<div class="col-md-4"><a class="btn btn-outline-success w-100" href="https://map.mwmesh.com" target="_blank" rel="noopener"><i class="bi bi-map me-1"></i>Network map</a></div>
-<div class="col-md-4"><a class="btn btn-outline-success w-100" href="https://chat.mwmesh.com/repeaters.html" target="_blank" rel="noopener"><i class="bi bi-reception-4 me-1"></i>Repeaters</a></div>
-</div>
-<p class="text-secondary mt-4 mb-0">Covered cities include Salt Lake City, Provo, Ogden, Logan, St. George, Las Vegas, Boise, Twin Falls, Pocatello, Idaho Falls, Rock Springs and Jackson Hole.</p>
 </div></section>
 </main>
 
-<!-- PAGE 3: GROUPS -->
+<!-- PAGE 4: GROUPS -->
 <main id="page-groups" class="hidden">
 <div id="ghero"></div>
 <section class="blk"><div class="container" style="max-width:900px">
@@ -310,9 +367,10 @@ section.blk{padding:40px 0}
     var parts=h.split('/');
     var tab='home';
     if(parts[0]==='start')tab='start';
+    else if(parts[0]==='tips')tab='tips';
     else if(parts[0]==='groups'||parts[0]==='communities'||parts[0]==='c')tab='groups';
     document.querySelectorAll('#tabs .nav-link').forEach(function(a){a.classList.toggle('active',a.dataset.tab===tab)});
-    ['home','start','groups'].forEach(function(t){$('page-'+t).classList.toggle('hidden',t!==tab)});
+    ['home','start','tips','groups'].forEach(function(t){$('page-'+t).classList.toggle('hidden',t!==tab)});
     var m=document.getElementById('menu');
     if(m&&m.classList.contains('show')&&window.bootstrap)bootstrap.Collapse.getOrCreateInstance(m).hide();
 
