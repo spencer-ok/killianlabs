@@ -87,7 +87,59 @@ section.blk{padding:40px 0}
 <p class="text-secondary small mt-2 mb-0">Information from <a href="https://mwmesh.com/" target="_blank" rel="noopener">mwmesh.com</a></p>
 </div></header>
 
-<section class="blk"><div class="container">
+<section class="blk" id="overviews"><div class="container">
+<h2 class="fw-bold mb-1">Overviews</h2>
+<p class="text-secondary mb-3">New to MeshCore? Start with the 6-minute audio guide or 7-minute visual walkthrough before diving into setup.</p>
+<div class="row g-3">
+<div class="col-lg-6">
+<div class="audio-card shadow-sm h-100 d-flex flex-column justify-content-between">
+<div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+<div>
+<div class="small fw-semibold text-uppercase" style="color:#1b6b4a;letter-spacing:.04em"><i class="bi bi-headphones me-1"></i>Audio Overview</div>
+<h5 class="mb-0 fw-bold">Off-Grid Texting With MeshCore Radios</h5>
+<div class="small text-secondary">~6 min audio overview &middot; listen while you set up</div>
+</div>
+<a class="btn btn-sm ctrl-btn" href="audio/meshcore-getting-started.m4a" download="Off_Grid_Texting_With_MeshCore_Radios.m4a" title="Download" aria-label="Download"><i class="bi bi-download"></i></a>
+</div>
+<div class="my-auto py-2">
+<audio id="meshAudio" src="audio/meshcore-getting-started.m4a" preload="metadata" style="display:none"></audio>
+<div class="d-flex align-items-center justify-content-center gap-2 mb-3">
+<button type="button" id="meshBackBtn" class="btn btn-sm ctrl-btn" title="Back 15 seconds" aria-label="Rewind 15 seconds"><i class="bi bi-rewind-fill me-1"></i>15s</button>
+<button type="button" id="meshPlayBtn" class="play-btn" title="Play / Pause" aria-label="Play audio guide"><i class="bi bi-play-fill"></i></button>
+<button type="button" id="meshFwdBtn" class="btn btn-sm ctrl-btn" title="Forward 15 seconds" aria-label="Fast forward 15 seconds">15s<i class="bi bi-fast-forward-fill ms-1"></i></button>
+</div>
+<div class="d-flex align-items-center gap-2">
+<span id="meshCurTime" class="small fw-semibold text-dark" style="min-width:38px">0:00</span>
+<input type="range" id="meshProgress" class="form-range flex-grow-1" min="0" max="1000" value="0" step="0.5" aria-label="Audio progress">
+<span id="meshDurTime" class="small fw-semibold text-dark" style="min-width:38px;text-align:right">0:00</span>
+<button type="button" id="meshSpeedBtn" class="btn btn-sm ctrl-btn" style="min-width:54px" title="Change playback speed" aria-label="Playback speed">1x</button>
+</div>
+</div>
+<div class="small text-secondary text-center mt-2">Tip: Use the speed toggle to listen at up to 2x.</div>
+</div>
+</div>
+<div class="col-lg-6">
+<div class="audio-card shadow-sm h-100 d-flex flex-column justify-content-between">
+<div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
+<div>
+<div class="small fw-semibold text-uppercase" style="color:#1b6b4a;letter-spacing:.04em"><i class="bi bi-play-btn me-1"></i>Video Overview</div>
+<h5 class="mb-0 fw-bold">Mesh Hub: Getting Started</h5>
+<div class="small text-secondary">~7 min visual walkthrough &middot; diagrams &amp; tips</div>
+</div>
+<a class="btn btn-sm ctrl-btn" href="video/meshcore-getting-started.mp4" download="Mesh_Hub__Getting_Started.mp4" title="Download" aria-label="Download"><i class="bi bi-download"></i></a>
+</div>
+<div class="ratio ratio-16x9 rounded overflow-hidden bg-dark my-auto">
+<video id="meshVideo" controls preload="metadata" playsinline style="width:100%;height:100%;object-fit:cover">
+<source src="video/meshcore-getting-started.mp4" type="video/mp4">
+Your browser does not support video playback. <a href="video/meshcore-getting-started.mp4">Download the video</a>.
+</video>
+</div>
+</div>
+</div>
+</div>
+</div></section>
+
+<section class="blk bg-light"><div class="container">
 <h2 class="fw-bold mb-3">What is a mesh network?</h2>
 <div class="row g-3">
 <div class="col-md-4"><div class="card hcard"><div class="card-body"><div class="big-ico mb-2"><i class="bi bi-phone"></i><i class="bi bi-arrow-right-short"></i><i class="bi bi-broadcast"></i></div><h5>Phone to radio</h5><p class="mb-0">Your phone connects to a small radio by Bluetooth. The radio does the work. You do not need Wi-Fi or cell service.</p></div></div></div>
@@ -148,7 +200,7 @@ section.blk{padding:40px 0}
 </div>
 </div></section>
 
-<section class="blk bg-light"><div class="container">
+<section class="blk"><div class="container">
 <h2 class="fw-bold mb-1">How it helps in an emergency</h2>
 <p class="text-secondary mb-3">Storms, quakes, fires and outages can knock out cell towers, or jam them with calls. Mesh does not depend on either.</p>
 <div class="row g-3">
@@ -158,58 +210,6 @@ section.blk{padding:40px 0}
 <div class="col-md-6"><div class="card hcard"><div class="card-body"><h5><i class="bi bi-shield-check text-success me-2"></i>Nothing to break in the middle</h5><p class="mb-0">Every radio and repeater stands on its own. If one fails, messages can take another path.</p></div></div></div>
 </div>
 <div class="alert alert-warning mt-4 mb-0"><i class="bi bi-exclamation-triangle me-1"></i><b>Know the limits.</b> Mesh sends short text, not calls or video. Range depends on hills and buildings. It only works if people set up a radio <u>before</u> the emergency. It does not call 911.</div>
-</div></section>
-
-<section class="blk" id="overviews"><div class="container">
-<h2 class="fw-bold mb-1">Overviews</h2>
-<p class="text-secondary mb-3">New to MeshCore? Start with the 6-minute audio guide or 7-minute visual walkthrough before diving into setup.</p>
-<div class="row g-3">
-<div class="col-lg-6">
-<div class="audio-card shadow-sm h-100 d-flex flex-column justify-content-between">
-<div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
-<div>
-<div class="small fw-semibold text-uppercase" style="color:#1b6b4a;letter-spacing:.04em"><i class="bi bi-headphones me-1"></i>Audio Overview</div>
-<h5 class="mb-0 fw-bold">Off-Grid Texting With MeshCore Radios</h5>
-<div class="small text-secondary">~6 min audio overview &middot; listen while you set up</div>
-</div>
-<a class="btn btn-sm ctrl-btn" href="audio/meshcore-getting-started.m4a" download="Off_Grid_Texting_With_MeshCore_Radios.m4a" title="Download" aria-label="Download"><i class="bi bi-download"></i></a>
-</div>
-<div class="my-auto py-2">
-<audio id="meshAudio" src="audio/meshcore-getting-started.m4a" preload="metadata" style="display:none"></audio>
-<div class="d-flex align-items-center justify-content-center gap-2 mb-3">
-<button type="button" id="meshBackBtn" class="btn btn-sm ctrl-btn" title="Back 15 seconds" aria-label="Rewind 15 seconds"><i class="bi bi-rewind-fill me-1"></i>15s</button>
-<button type="button" id="meshPlayBtn" class="play-btn" title="Play / Pause" aria-label="Play audio guide"><i class="bi bi-play-fill"></i></button>
-<button type="button" id="meshFwdBtn" class="btn btn-sm ctrl-btn" title="Forward 15 seconds" aria-label="Fast forward 15 seconds">15s<i class="bi bi-fast-forward-fill ms-1"></i></button>
-</div>
-<div class="d-flex align-items-center gap-2">
-<span id="meshCurTime" class="small fw-semibold text-dark" style="min-width:38px">0:00</span>
-<input type="range" id="meshProgress" class="form-range flex-grow-1" min="0" max="1000" value="0" step="0.5" aria-label="Audio progress">
-<span id="meshDurTime" class="small fw-semibold text-dark" style="min-width:38px;text-align:right">0:00</span>
-<button type="button" id="meshSpeedBtn" class="btn btn-sm ctrl-btn" style="min-width:54px" title="Change playback speed" aria-label="Playback speed">1x</button>
-</div>
-</div>
-<div class="small text-secondary text-center mt-2">Tip: Use the speed toggle to listen at up to 2x.</div>
-</div>
-</div>
-<div class="col-lg-6">
-<div class="audio-card shadow-sm h-100 d-flex flex-column justify-content-between">
-<div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
-<div>
-<div class="small fw-semibold text-uppercase" style="color:#1b6b4a;letter-spacing:.04em"><i class="bi bi-play-btn me-1"></i>Video Overview</div>
-<h5 class="mb-0 fw-bold">Mesh Hub: Getting Started</h5>
-<div class="small text-secondary">~7 min visual walkthrough &middot; diagrams &amp; tips</div>
-</div>
-<a class="btn btn-sm ctrl-btn" href="video/meshcore-getting-started.mp4" download="Mesh_Hub__Getting_Started.mp4" title="Download" aria-label="Download"><i class="bi bi-download"></i></a>
-</div>
-<div class="ratio ratio-16x9 rounded overflow-hidden bg-dark my-auto">
-<video id="meshVideo" controls preload="metadata" playsinline style="width:100%;height:100%;object-fit:cover">
-<source src="video/meshcore-getting-started.mp4" type="video/mp4">
-Your browser does not support video playback. <a href="video/meshcore-getting-started.mp4">Download the video</a>.
-</video>
-</div>
-</div>
-</div>
-</div>
 </div></section>
 
 <section class="blk bg-light"><div class="container text-center">
