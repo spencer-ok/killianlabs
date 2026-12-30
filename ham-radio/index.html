@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ham Radio Hub | Killian Labs</title>
+<link rel="icon" type="image/x-icon" href="../favicon.ico">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-C01RZS41RL"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-C01RZS41RL');</script>
+<style>
+body{font-family:'Segoe UI',system-ui,sans-serif;color:#333;min-height:100vh;display:flex;flex-direction:column}
+.navbar{background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.navbar-brand{font-weight:700;color:#1976d2}
+.navbar .nav-link{font-weight:600;color:#555;padding:.6rem .9rem;border-radius:8px}
+.navbar .nav-link.active{color:#1976d2;background:#e8f2fc}
+.hero{padding:56px 0 44px;background:linear-gradient(135deg,#f4f8fd 0%,#dbeafd 100%);text-align:center}
+.hero h1{font-size:clamp(1.9rem,6vw,2.8rem);font-weight:700;color:#1558a0}
+.hero2{padding:50px 0 40px;background:linear-gradient(135deg,#f4f8fd 0%,#dbeafd 100%);text-align:center}
+.hero2 h1{font-size:clamp(1.8rem,5.5vw,2.5rem);font-weight:700;color:#1558a0;margin:0}
+.hero2 .sub{color:#5a6570;font-size:1.1rem;max-width:46rem;margin-left:auto;margin-right:auto}
+.hero2 .chip{display:inline-flex;align-items:center;gap:6px;background:#fff;color:#1976d2;border-radius:999px;padding:5px 14px;font-size:.9rem;font-weight:600;box-shadow:0 2px 8px rgba(25,118,210,.16);margin-bottom:14px}
+.stat{background:#fff;border-radius:12px;padding:16px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.stat b{display:block;font-size:1.6rem;color:#1976d2}
+.card{border:0;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.hcard{height:100%}
+.step{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid #eee}
+.step:last-child{border:0}
+.num{flex:0 0 36px;height:36px;border-radius:50%;background:#1976d2;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+section.blk{padding:40px 0}
+.hidden{display:none!important}
+.big-ico{font-size:2rem;color:#1976d2}
+.price-pill{display:inline-block;background:#e8f2fc;color:#1558a0;font-weight:600;font-size:.82rem;border-radius:999px;padding:3px 10px}
+.btn{white-space:normal}
+.btn-ham{background:#1976d2;border-color:#1976d2;color:#fff}
+.btn-ham:hover{background:#1558a0;border-color:#1558a0;color:#fff}
+.btn-outline-ham{border-color:#1976d2;color:#1976d2}
+.btn-outline-ham:hover{background:#1976d2;color:#fff}
+.mesh-callout{background:linear-gradient(135deg,#f1f8f4 0%,#e2f3ea 100%);border-left:4px solid #1b6b4a}
+@media (max-width:576px){.stat b{font-size:1.3rem}.btn-lg{width:100%}}
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-md sticky-top">
+<div class="container">
+<a class="navbar-brand" href="#home"><i class="bi bi-broadcast me-1"></i>Ham Radio Hub</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav me-auto mt-2 mt-md-0" id="tabs">
+<li class="nav-item"><a class="nav-link" href="#home" data-tab="home">What is Ham Radio?</a></li>
+<li class="nav-item"><a class="nav-link" href="#license" data-tab="license">Get Licensed</a></li>
+<li class="nav-item"><a class="nav-link" href="#gear" data-tab="gear">Gear &amp; GMRS</a></li>
+<li class="nav-item"><a class="nav-link" href="#start" data-tab="start">Getting Started</a></li>
+</ul>
+<div class="d-flex flex-column flex-md-row gap-2 my-2 my-md-0">
+<a class="btn btn-outline-primary btn-sm" href="../comms/"><i class="bi bi-shield-check me-1"></i>Comms Hub</a>
+<a class="btn btn-outline-secondary btn-sm" href="../"><i class="bi bi-arrow-left me-1"></i>Killian Labs</a>
+</div>
+</div>
+</div>
+</nav>
+
+<!-- PAGE 1: WHAT IS HAM RADIO -->
+<main id="page-home" class="hidden">
+<header class="hero"><div class="container">
+<h1>Talk across town—or across the valley—when the grid is down</h1>
+<p class="lead text-secondary mb-3" style="max-width:46rem;margin:0 auto">Ham (amateur) radio lets you communicate by voice with no cell towers, no Wi-Fi, and no monthly bill. It is one of the most reliable tools for emergency communication.</p>
+<div class="mt-3">
+<a class="btn btn-ham btn-lg me-md-2 mb-2" href="#license"><i class="bi bi-patch-check me-1"></i>Get licensed</a>
+<a class="btn btn-outline-ham btn-lg mb-2" href="#gear"><i class="bi bi-cpu me-1"></i>Starter radios &amp; base setup</a>
+</div>
+<p class="text-secondary small mt-2 mb-0">Local reference &amp; inspiration from <a href="https://noji.com/hamradio/hamradio.php" target="_blank" rel="noopener">noji.com</a></p>
+</div></header>
+
+<section class="blk"><div class="container">
+<h2 class="fw-bold mb-3">What is ham radio?</h2>
+<div class="row g-3">
+<div class="col-md-4"><div class="card hcard"><div class="card-body"><div class="big-ico mb-2"><i class="bi bi-walkie-talkie"></i></div><h5>Radio to radio (simplex)</h5><p class="mb-0">Talk directly from one radio to another with nothing in between. Ideal for checking on family, neighbors, or a nearby group.</p></div></div></div>
+<div class="col-md-4"><div class="card hcard"><div class="card-body"><div class="big-ico mb-2"><i class="bi bi-broadcast-pin"></i></div><h5>Repeaters extend your reach</h5><p class="mb-0">Community-run repeaters on mountains and high buildings rebroadcast your signal across whole counties and valleys.</p></div></div></div>
+<div class="col-md-4"><div class="card hcard"><div class="card-body"><div class="big-ico mb-2"><i class="bi bi-people"></i></div><h5>Built for emergencies</h5><p class="mb-0">Licensed operators run regular local check-ins and support communities when storms, quakes, or outages knock out normal service.</p></div></div></div>
+</div>
+<div class="row g-3 text-center mt-1">
+<div class="col-6 col-md-3"><div class="stat"><b>0</b>cell towers needed</div></div>
+<div class="col-6 col-md-3"><div class="stat"><b>Miles</b>of voice range</div></div>
+<div class="col-6 col-md-3"><div class="stat"><b>35 Qs</b>entry exam</div></div>
+<div class="col-6 col-md-3"><div class="stat"><b>$35</b>FCC fee (10 yrs)</div></div>
+</div>
+</div></section>
+
+<section class="blk bg-light"><div class="container">
+<h2 class="fw-bold mb-1">How it helps in an emergency</h2>
+<p class="text-secondary mb-3">When cell networks overload or lose power, voice radio keeps working on batteries, solar, or a car.</p>
+<div class="row g-3">
+<div class="col-md-6"><div class="card hcard"><div class="card-body"><h5><i class="bi bi-wifi-off text-primary me-2"></i>Works off the grid</h5><p class="mb-0">No internet, phone plan, or cloud server required. Run a handheld for days on spare batteries or a mobile radio from a 12V battery.</p></div></div></div>
+<div class="col-md-6"><div class="card hcard"><div class="card-body"><h5><i class="bi bi-chat-dots text-primary me-2"></i>Real-time voice updates</h5><p class="mb-0">Listen to local conditions and emergency traffic instantly—even before you ever key up the microphone.</p></div></div></div>
+<div class="col-md-6"><div class="card hcard"><div class="card-body"><h5><i class="bi bi-geo-alt text-primary me-2"></i>Wide local coverage</h5><p class="mb-0">With a good antenna or a local repeater, a modest radio can reach miles farther than typical store-bought walkie-talkies.</p></div></div></div>
+<div class="col-md-6"><div class="card hcard"><div class="card-body"><h5><i class="bi bi-battery-charging text-primary me-2"></i>Flexible power &amp; antennas</h5><p class="mb-0">Swap in a better whip antenna, attach a magnetic car antenna, or connect a 12V backup battery in minutes.</p></div></div></div>
+</div>
+
+<div class="card mesh-callout mt-4"><div class="card-body d-flex justify-content-between align-items-center flex-wrap gap-3">
+<div>
+<h5 class="mb-1" style="color:#1b6b4a"><i class="bi bi-diagram-3 me-2"></i>Want no-license off-grid texting too?</h5>
+<p class="mb-0 text-secondary">Ham radio excels at <strong>voice</strong>. Pair it with our <strong>Mesh Hub</strong> for battery-friendly, grid-down <strong>text messaging</strong>—no license needed.</p>
+</div>
+<a class="btn btn-success" href="../mesh/"><i class="bi bi-arrow-right me-1"></i>Visit Mesh Hub</a>
+</div></div>
+
+<div class="alert alert-warning mt-4 mb-0"><i class="bi bi-exclamation-triangle me-1"></i><b>Know the limits.</b> Anyone can <em>listen</em>, but you need an FCC license to transmit on ham frequencies (except in genuine life-safety emergencies). Range depends on hills, buildings, and antenna height. Practice <u>before</u> an emergency—and remember radio does not replace calling 911 when phone service is working.</div>
+</div></section>
+
+<section class="blk"><div class="container text-center">
+<h2 class="fw-bold mb-3">Ready to dive in?</h2>
+<a class="btn btn-ham btn-lg me-md-2 mb-2" href="#license"><i class="bi bi-patch-check me-1"></i>How to get licensed</a>
+<a class="btn btn-outline-ham btn-lg me-md-2 mb-2" href="#gear"><i class="bi bi-cpu me-1"></i>Gear &amp; GMRS</a>
+<a class="btn btn-outline-secondary btn-lg mb-2" href="#start"><i class="bi bi-rocket-takeoff me-1"></i>Getting started</a>
+</div></section>
+</main>
+
+<!-- PAGE 2: GET LICENSED -->
+<main id="page-license" class="hidden">
+<header class="hero2"><div class="container">
+<span class="chip"><i class="bi bi-patch-check"></i>No Morse code required</span>
+<h1>Get your ham license</h1>
+<p class="sub mt-2 mb-3">The entry-level <strong>Technician</strong> license is 35 multiple-choice questions drawn from a published pool. With focused practice, most people pass in a week or two.</p>
+<a class="btn btn-ham btn-lg me-2 mb-2" href="https://hamstudy.org/" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right me-1"></i>Start on hamstudy.org</a>
+<a class="btn btn-outline-ham btn-lg mb-2" href="#gear"><i class="bi bi-cpu me-1"></i>Explore starter gear</a>
+</div></header>
+
+<section class="blk"><div class="container" style="max-width:920px">
+
+<div class="card border-primary mb-4" style="border-width:2px!important"><div class="card-body p-4">
+<div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
+<h3 class="h4 fw-bold text-primary mb-0"><i class="bi bi-star-fill text-warning me-2"></i>Best Way to Study: HamStudy.org</h3>
+<span class="price-pill">Free on web · Paid app worth it</span>
+</div>
+<p class="mb-3">If you only use one study resource, make it <a href="https://hamstudy.org/" target="_blank" rel="noopener"><strong>hamstudy.org</strong></a>. It uses the exact official FCC question pool, explains <em>why</em> each answer is right or wrong, and lets you take realistic practice exams—and find your test session when you are ready.</p>
+<div class="row g-3">
+<div class="col-md-6"><div class="p-3 bg-light rounded-3 h-100">
+<h6 class="fw-bold mb-2"><i class="bi bi-phone text-primary me-1"></i>Why just buy the HamStudy app?</h6>
+<ul class="mb-0 small">
+<li class="mb-1"><strong>Works offline:</strong> study on planes, in waiting rooms, or anywhere with spotty service.</li>
+<li class="mb-1"><strong>Smart tracking:</strong> automatically focuses on questions you haven't seen or tend to miss.</li>
+<li class="mb-1"><strong>Quick sessions:</strong> knock out 5–10 minutes at a time from your phone instead of cramming at a desk.</li>
+<li class="mb-1"><strong>Small one-time cost:</strong> usually just a few dollars, with no subscription—and buying it helps support the team that keeps HamStudy free on the web.</li>
+</ul>
+</div></div>
+<div class="col-md-6"><div class="p-3 bg-light rounded-3 h-100">
+<h6 class="fw-bold mb-2"><i class="bi bi-bullseye text-primary me-1"></i>How to know you're ready</h6>
+<ul class="mb-0 small">
+<li class="mb-1">Work through the <strong>Technician</strong> pool in Study Mode until your aptitude is around <strong>80–85%+</strong>.</li>
+<li class="mb-1">Take a few timed practice exams.</li>
+<li class="mb-1">When you consistently score <strong>80% or higher</strong> (passing is 26 of 35, or ~74%), you are ready to book your test.</li>
+</ul>
+</div></div>
+</div>
+<div class="mt-3">
+<a class="btn btn-ham me-2 mb-2" href="https://hamstudy.org/" target="_blank" rel="noopener"><i class="bi bi-globe me-1"></i>Open hamstudy.org</a>
+<a class="btn btn-outline-ham mb-2" href="https://hamstudy.org/sessions" target="_blank" rel="noopener"><i class="bi bi-calendar-event me-1"></i>Find an exam session</a>
+</div>
+</div></div>
+
+<h2 class="fw-bold mb-2">Four simple steps to your callsign</h2>
+<div class="card"><div class="card-body">
+<div class="step"><div class="num">1</div><div><h5 class="mb-1">Get a free FCC FRN number</h5><p class="mb-0">Register on the FCC CORES system before your exam so the examiners can attach your passing test to your profile.</p></div></div>
+<div class="step"><div class="num">2</div><div><h5 class="mb-1">Study the Technician pool</h5><p class="mb-1">Use <a href="https://hamstudy.org/" target="_blank" rel="noopener">hamstudy.org</a> (or the HamStudy mobile app) for short daily sessions until practice tests feel easy.</p></div></div>
+<div class="step"><div class="num">3</div><div><h5 class="mb-1">Take your exam</h5><p class="mb-1">Take it <strong>online from home</strong> or <strong>in person</strong> with a local club. Exam fees are typically $0–$15 depending on the volunteer examiner group.</p></div></div>
+<div class="step"><div class="num">4</div><div><h5 class="mb-1">Pay the FCC fee &amp; go on the air</h5><p class="mb-0">Once processed, pay the <strong>$35 FCC application fee</strong> (good for 10 years). Your callsign is usually issued shortly after.</p></div></div>
+</div></div>
+
+<div class="alert alert-info mt-4 mb-0"><i class="bi bi-info-circle me-1"></i><b>Don't want to take an exam?</b> Scroll over to the <a href="#gear"><strong>Gear &amp; GMRS</strong></a> tab to see how GMRS compares—it covers your whole immediate family under one no-test license.</div>
+</div></section>
+</main>
+
+<!-- PAGE 3: GEAR & GMRS -->
+<main id="page-gear" class="hidden">
+<header class="hero2"><div class="container">
+<span class="chip"><i class="bi bi-cpu"></i>Practical hardware examples</span>
+<h1>Starter radios, base stations &amp; GMRS</h1>
+<p class="sub mt-2 mb-0">You don't need expensive gear to be prepared. Start with a reliable handheld, add a simple base station later, or look at GMRS if you want easy family coverage.</p>
+</div></header>
+
+<section class="blk"><div class="container">
+<h2 class="fw-bold mb-1">Affordable, reliable handheld radios</h2>
+<p class="text-secondary mb-3">A good dual-band (2m / 70cm) handheld lets you listen immediately and talk locally once licensed. Tip: upgrading the stock rubber duck antenna (for example, to a flexible whip) is usually the cheapest big boost in range.</p>
+<div class="row g-3">
+<div class="col-md-4"><div class="card hcard"><div class="card-body">
+<div class="d-flex justify-content-between align-items-center mb-2"><h5 class="mb-0">Baofeng UV-5R</h5><span class="price-pill">~$25–$35</span></div>
+<p class="small text-secondary mb-2"><strong>Best ultra-budget starter</strong></p>
+<p class="mb-0 small">Cheap, widely supported in CHIRP, easy to hand to family as a backup or starter radio. Great value—just expect basic audio and front-end filtering compared to bigger brands.</p>
+</div></div></div>
+<div class="col-md-4"><div class="card hcard"><div class="card-body">
+<div class="d-flex justify-content-between align-items-center mb-2"><h5 class="mb-0">Baofeng UV-9R Pro</h5><span class="price-pill">~$35–$50</span></div>
+<p class="small text-secondary mb-2"><strong>Budget rugged upgrade</strong></p>
+<p class="mb-0 small">Adds a tougher, water-resistant body (IP67-rated style) and slightly larger feel than a standard UV-5R—nice for go-bags, camping, and outdoor emergencies.</p>
+</div></div></div>
+<div class="col-md-4"><div class="card hcard"><div class="card-body">
+<div class="d-flex justify-content-between align-items-center mb-2"><h5 class="mb-0">Yaesu FT-60R / FT-65R</h5><span class="price-pill">~$100–$160</span></div>
+<p class="small text-secondary mb-2"><strong>Step-up reliability</strong></p>
+<p class="mb-0 small">Built like tanks with cleaner receivers, clearer audio, and rock-solid reliability. The <strong>FT-60R</strong> is a longtime favorite; the <strong>FT-65R</strong> is a lighter, lower-cost Yaesu option.</p>
+</div></div></div>
+</div>
+<p class="small text-secondary mt-2 mb-0"><i class="bi bi-lightbulb me-1"></i>For GMRS specifically, look for an FCC Part 95E type-accepted handheld such as the <strong>Baofeng UV-9G</strong> (~$35–$50).</p>
+</div></section>
+
+<section class="blk bg-light"><div class="container">
+<h2 class="fw-bold mb-1">What a simple base station can look like</h2>
+<p class="text-secondary mb-3">When a 5W handheld isn't enough—especially indoors or across a wide valley—a 12V mobile radio on your desk with an outdoor antenna turns into a rock-solid home base station. Here is one proven example setup (prices are approximate and vary over time):</p>
+<div class="card"><div class="card-body p-0">
+<div class="table-responsive"><table class="table table-hover mb-0">
+<thead class="table-light"><tr><th>Role</th><th>Example Hardware</th><th>Approx. Price</th><th>Why It Matters</th></tr></thead>
+<tbody>
+<tr><td><b>Radio</b></td><td>Yaesu FT-2980R (2m, up to 80W)</td><td>~$150–$170</td><td>High power, simple controls, famously durable, fanless heatsink.</td></tr>
+<tr><td><b>Power supply</b></td><td>Mega Watts S-350-12 (12V DC)</td><td>~$50</td><td>Converts wall power to clean 12V DC for desk/home operation.</td></tr>
+<tr><td><b>Base antenna</b></td><td>2m J-Pole (external/mast-mounted)</td><td>~$25–$50</td><td>Biggest single range boost—see <a href="https://noji.com/hamradio/jpole.php" target="_blank" rel="noopener">noji.com J-Pole guide</a>.</td></tr>
+<tr><td><b>Feed line</b></td><td>RG-213 coax (~40 ft)</td><td>~$75</td><td>Low-loss cable connecting your outdoor antenna to the radio.</td></tr>
+<tr class="table-primary"><td colspan="2"><b>Core home base station total</b></td><td colspan="2"><b>~$300–$350</b> (before tax/shipping)</td></tr>
+<tr><td><b>Battery backup</b></td><td>12V SLA / deep-cycle (or LiFePO4) battery</td><td>~$75+</td><td>Keeps your base station running when the power goes out.</td></tr>
+<tr><td><b>DC power cables</b></td><td>Powerwerx OEM-T adapters (car/battery)</td><td>~$13–$15 ea.</td><td>Quickly move the same radio between desk power, battery, or car.</td></tr>
+<tr><td><b>Mobile antenna</b></td><td>Diamond dual-band + mag mount</td><td>~$65–$90</td><td>Turns your vehicle into a strong mobile station in minutes.</td></tr>
+</tbody></table></div>
+</div></div>
+<p class="small text-secondary mt-2 mb-0"><i class="bi bi-lightbulb me-1"></i><b>Pro tip:</b> Standardize on Powerpole / OEM-T connectors so you can swap between wall power, a backup battery, and a vehicle without rewiring.</p>
+</div></section>
+
+<section class="blk"><div class="container">
+<h2 class="fw-bold mb-1">What about GMRS? (Pros &amp; Cons)</h2>
+<p class="text-secondary mb-3"><strong>GMRS</strong> (General Mobile Radio Service) is a popular family emergency radio service on UHF channels (462 / 467 MHz). It requires an FCC license, but there is <strong>no exam</strong>—just a <strong>$35 fee for 10 years</strong> that covers you and your immediate family.</p>
+<div class="row g-3">
+<div class="col-md-6"><div class="card hcard border-success" style="border-top:4px solid #198754"><div class="card-body">
+<h5 class="text-success mb-2"><i class="bi bi-check-circle-fill me-1"></i>GMRS Pluses</h5>
+<ul class="mb-0">
+<li class="mb-1"><strong>No test required:</strong> pay $35 and apply online for a 10-year license.</li>
+<li class="mb-1"><strong>Covers the whole family:</strong> spouses, kids, parents, and siblings can share one callsign.</li>
+<li class="mb-1"><strong>Simple &amp; channelized:</strong> easy to hand to non-technical family members with minimal training.</li>
+<li class="mb-1"><strong>Stronger than FRS:</strong> allows higher power, detachable antennas, and access to GMRS repeaters.</li>
+<li class="mb-1"><strong>Interoperable with FRS:</strong> shares the main 22 channels so you can still talk to basic walkie-talkies.</li>
+</ul>
+</div></div></div>
+<div class="col-md-6"><div class="card hcard border-danger" style="border-top:4px solid #dc3545"><div class="card-body">
+<h5 class="text-danger mb-2"><i class="bi bi-x-circle-fill me-1"></i>GMRS Cons</h5>
+<ul class="mb-0">
+<li class="mb-1"><strong>UHF only:</strong> no VHF (2m), no HF long-distance bands, and no custom frequency freedom.</li>
+<li class="mb-1"><strong>Stricter radio rules:</strong> FCC requires Part 95E type-accepted GMRS radios (no transmitting on GMRS with unlocked ham radios).</li>
+<li class="mb-1"><strong>Smaller emergency network:</strong> far fewer wide-area linked repeaters and organized volunteer nets than ham radio.</li>
+<li class="mb-1"><strong>Limited power on some channels:</strong> channels 8–14 are capped at 0.5W, and fixed channel numbering limits flexibility.</li>
+<li class="mb-1"><strong>Less room to grow:</strong> great for family check-ins, not for experimenting, satellite, digital modes, or long-haul HF.</li>
+</ul>
+</div></div></div>
+</div>
+
+<div class="card mt-4"><div class="card-body p-0">
+<div class="table-responsive"><table class="table table-sm mb-0 align-middle">
+<thead class="table-light"><tr><th>Feature</th><th>Ham Radio (Tech)</th><th>GMRS</th><th>Mesh Hub (<a href="../mesh/">../mesh/</a>)</th></tr></thead>
+<tbody>
+<tr><td><b>Primary use</b></td><td>Voice &amp; emergency nets</td><td>Family voice check-ins</td><td>Off-grid text messages</td></tr>
+<tr><td><b>FCC License</b></td><td>Exam + $35 / 10 yrs</td><td>No exam, $35 / 10 yrs</td><td>None required</td></tr>
+<tr><td><b>Family coverage</b></td><td>1 person per license</td><td>Whole immediate family</td><td>Anyone with a node</td></tr>
+<tr><td><b>Typical cost to start</b></td><td>~$30–$150</td><td>~$35–$50</td><td>~$30–$75</td></tr>
+<tr><td><b>Best strength</b></td><td>Biggest reach &amp; community</td><td>Easiest voice setup for family</td><td>Quiet, low-power texting</td></tr>
+</tbody></table></div>
+</div></div>
+</div></section>
+</main>
+
+<!-- PAGE 4: GETTING STARTED -->
+<main id="page-start" class="hidden">
+<header class="hero2"><div class="container">
+<span class="chip"><i class="bi bi-rocket-takeoff"></i>Simple roadmap</span>
+<h1>Getting started</h1>
+<p class="sub mt-2 mb-0">You don't need to master everything on day one. Follow these five steps and use trusted community sites for deep dives, local repeaters, and club nets.</p>
+</div></header>
+
+<section class="blk"><div class="container" style="max-width:920px">
+<div class="card mb-4"><div class="card-body">
+<div class="step"><div class="num">1</div><div><h5 class="mb-1">Decide your lane: Ham, GMRS, or both</h5><p class="mb-0">Start with <strong>GMRS</strong> if you just want easy family voice right away, or jump into the <strong>Ham Technician</strong> license for the biggest emergency network and range.</p></div></div>
+<div class="step"><div class="num">2</div><div><h5 class="mb-1">Study with HamStudy.org</h5><p class="mb-1">Use the free web site or grab the low-cost offline app so you can practice anywhere.</p><a class="btn btn-sm btn-outline-ham" href="#license"><i class="bi bi-patch-check me-1"></i>See licensing guide</a></div></div>
+<div class="step"><div class="num">3</div><div><h5 class="mb-1">Get a reliable starter handheld</h5><p class="mb-1">Start inexpensive (like a UV-5R or UV-9R Pro) or invest in a durable Yaesu FT-60R / FT-65R. Add a spare battery and a better whip antenna when you can.</p><a class="btn btn-sm btn-outline-ham" href="#gear"><i class="bi bi-cpu me-1"></i>Compare gear examples</a></div></div>
+<div class="step"><div class="num">4</div><div><h5 class="mb-1">Find local repeaters &amp; just listen</h5><p class="mb-0">Look up active repeaters near you on <strong>RepeaterBook</strong> and browse <strong>noji.com</strong> for local clubs and weekly nets. Listening is the easiest way to learn how things flow.</p></div></div>
+<div class="step"><div class="num">5</div><div><h5 class="mb-1">Upgrade your antenna &amp; backup power</h5><p class="mb-0">When you're ready for more range, pair a 12V mobile radio with an external J-Pole antenna and backup battery—and test it before you ever need it.</p></div></div>
+</div></div>
+
+<h2 class="fw-bold mb-3">Helpful resources</h2>
+<div class="row g-3">
+<div class="col-md-4 col-sm-6"><a class="btn btn-outline-ham w-100 h-100 d-flex flex-column align-items-center justify-content-center py-3" href="https://noji.com/hamradio/hamradio.php" target="_blank" rel="noopener"><i class="bi bi-compass fs-4 mb-1"></i><b>noji.com</b><span class="small text-secondary">Beginner &amp; local reference</span></a></div>
+<div class="col-md-4 col-sm-6"><a class="btn btn-outline-ham w-100 h-100 d-flex flex-column align-items-center justify-content-center py-3" href="https://noji.com/hamradio/groups.php" target="_blank" rel="noopener"><i class="bi bi-people fs-4 mb-1"></i><b>Local Ham Groups</b><span class="small text-secondary">Clubs &amp; nets (noji.com)</span></a></div>
+<div class="col-md-4 col-sm-6"><a class="btn btn-outline-ham w-100 h-100 d-flex flex-column align-items-center justify-content-center py-3" href="https://noji.com/hamradio/jpole.php" target="_blank" rel="noopener"><i class="bi bi-broadcast fs-4 mb-1"></i><b>J-Pole Antenna Guide</b><span class="small text-secondary">Base antenna info (noji.com)</span></a></div>
+<div class="col-md-4 col-sm-6"><a class="btn btn-outline-ham w-100 h-100 d-flex flex-column align-items-center justify-content-center py-3" href="https://hamstudy.org/" target="_blank" rel="noopener"><i class="bi bi-patch-check fs-4 mb-1"></i><b>hamstudy.org</b><span class="small text-secondary">Study, app &amp; exam finder</span></a></div>
+<div class="col-md-4 col-sm-6"><a class="btn btn-outline-ham w-100 h-100 d-flex flex-column align-items-center justify-content-center py-3" href="https://www.repeaterbook.com/" target="_blank" rel="noopener"><i class="bi bi-broadcast-pin fs-4 mb-1"></i><b>RepeaterBook</b><span class="small text-secondary">Find nearby repeaters</span></a></div>
+<div class="col-md-4 col-sm-6"><a class="btn btn-outline-ham w-100 h-100 d-flex flex-column align-items-center justify-content-center py-3" href="https://www.arrl.org/" target="_blank" rel="noopener"><i class="bi bi-globe fs-4 mb-1"></i><b>ARRL</b><span class="small text-secondary">National ham radio info</span></a></div>
+<div class="col-12"><a class="btn btn-outline-success w-100 py-3" href="../mesh/"><i class="bi bi-diagram-3 me-2"></i><b>Mesh Hub (Killian Labs)</b> — No-license, off-grid text messaging companion</a></div>
+</div>
+</div></section>
+</main>
+
+<footer class="py-4 text-center text-secondary small mt-auto border-top bg-white">&copy; Killian Labs</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+(function(){
+  var tabs=['home','license','gear','start'];
+  function route(){
+    var h=location.hash.replace(/^#/,'').split('/')[0];
+    var tab=tabs.indexOf(h)!==-1?h:'home';
+    document.querySelectorAll('#tabs .nav-link').forEach(function(a){
+      a.classList.toggle('active',a.dataset.tab===tab);
+    });
+    tabs.forEach(function(t){
+      document.getElementById('page-'+t).classList.toggle('hidden',t!==tab);
+    });
+    var m=document.getElementById('menu');
+    if(m&&m.classList.contains('show')&&window.bootstrap){
+      bootstrap.Collapse.getOrCreateInstance(m).hide();
+    }
+    window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange',route);
+  route();
+})();
+</script>
+</body>
+</html>

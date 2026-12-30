@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Family Emergency Comms Plan | Killian Labs</title>
+<link rel="icon" type="image/x-icon" href="../favicon.ico">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-C01RZS41RL"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-C01RZS41RL');</script>
+<style>
+body{font-family:'Segoe UI',system-ui,sans-serif;color:#222;background:#f5f7fa}
+.navbar{background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.navbar-brand{font-weight:700;color:#1d4e89}
+.sheet{background:#fff;max-width:860px;margin:24px auto;padding:32px;border-radius:12px;box-shadow:0 4px 18px rgba(0,0,0,.08)}
+.sheet-header{border-bottom:3px solid #1d4e89;padding-bottom:12px;margin-bottom:20px}
+.sheet-header h1{font-size:1.7rem;font-weight:700;color:#163d6b;margin:0}
+.sec-title{font-size:1.05rem;font-weight:700;color:#1d4e89;background:#eef4fb;padding:6px 12px;border-left:4px solid #1d4e89;border-radius:4px;margin:20px 0 10px}
+.form-control-line{border:0;border-bottom:1px solid #adb5bd;border-radius:0;padding:4px 4px;font-size:.92rem;background:transparent;width:100%}
+.form-control-line:focus{outline:none;border-bottom-color:#1d4e89;background:#f8fbff}
+table.plan-table{width:100%;border-collapse:collapse;font-size:.9rem}
+table.plan-table th{background:#f8f9fa;font-weight:600;padding:6px 8px;border:1px solid #dee2e6;font-size:.82rem;text-transform:uppercase;letter-spacing:.3px;color:#555}
+table.plan-table td{padding:4px 6px;border:1px solid #dee2e6;vertical-align:middle}
+.field-label{font-size:.78rem;font-weight:600;text-transform:uppercase;letter-spacing:.3px;color:#555;margin-bottom:2px}
+.check-box-line{display:inline-flex;align-items:center;gap:6px;margin-right:16px;font-size:.9rem}
+.print-only{display:none}
+@media print{
+  body{background:#fff;font-size:10.5pt}
+  .no-print{display:none!important}
+  .print-only{display:block}
+  .sheet{max-width:100%;margin:0;padding:0;box-shadow:none;border-radius:0}
+  .sheet-header{margin-bottom:12px;padding-bottom:8px}
+  .sec-title{margin:12px 0 6px;background:#eef4fb!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  table.plan-table th{background:#f2f4f7!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .form-control-line{border-bottom:1px solid #999;padding:2px 2px;font-size:9.5pt}
+  @page{size:letter;margin:0.5in}
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar sticky-top no-print">
+<div class="container">
+<a class="navbar-brand" href="./"><i class="bi bi-shield-check me-2"></i>Emergency Comms Hub</a>
+<div class="d-flex gap-2">
+<a class="btn btn-outline-primary btn-sm" href="./"><i class="bi bi-arrow-left me-1"></i>Comms Hub</a>
+<a class="btn btn-outline-secondary btn-sm" href="../">Killian Labs</a>
+</div>
+</div>
+</nav>
+
+<div class="container no-print mt-4" style="max-width:860px">
+<div class="card border-0 shadow-sm"><div class="card-body d-flex justify-content-between align-items-center flex-wrap gap-3">
+<div>
+<h5 class="fw-bold mb-1"><i class="bi bi-printer text-primary me-2"></i>Fill in online or print blank</h5>
+<p class="small text-secondary mb-0">Type your info below and click <strong>Print / Save as PDF</strong>, or leave it blank to write in by hand. Nothing you type leaves your browser.</p>
+</div>
+<div class="d-flex gap-2">
+<button type="button" class="btn btn-primary" onclick="window.print()"><i class="bi bi-printer me-1"></i>Print / Save PDF</button>
+<button type="button" class="btn btn-outline-secondary" onclick="clearPlan()">Clear</button>
+</div>
+</div></div>
+</div>
+
+<main class="sheet">
+<div class="sheet-header d-flex justify-content-between align-items-end flex-wrap gap-2">
+<div>
+<h1>Family Emergency Communications Plan</h1>
+<div class="small text-secondary">Keep a copy on the fridge, in each car, and in your go-bags. Review every 6 months.</div>
+</div>
+<div style="min-width:170px">
+<div class="field-label">Last Updated</div>
+<input type="text" class="form-control-line" placeholder="Month / Year">
+</div>
+</div>
+
+<!-- 1. HOUSEHOLD -->
+<div class="sec-title">1. Household &amp; Family Contacts</div>
+<table class="plan-table mb-2">
+<thead>
+<tr><th style="width:24%">Name</th><th style="width:22%">Mobile Phone</th><th style="width:28%">Work / School / Address</th><th style="width:26%">Notes / Callsign</th></tr>
+</thead>
+<tbody>
+<tr><td><input class="form-control-line" placeholder="Name"></td><td><input class="form-control-line" placeholder="(   )    -"></td><td><input class="form-control-line"></td><td><input class="form-control-line"></td></tr>
+<tr><td><input class="form-control-line"></td><td><input class="form-control-line"></td><td><input class="form-control-line"></td><td><input class="form-control-line"></td></tr>
+<tr><td><input class="form-control-line"></td><td><input class="form-control-line"></td><td><input class="form-control-line"></td><td><input class="form-control-line"></td></tr>
+<tr><td><input class="form-control-line"></td><td><input class="form-control-line"></td><td><input class="form-control-line"></td><td><input class="form-control-line"></td></tr>
+<tr><td><input class="form-control-line"></td><td><input class="form-control-line"></td><td><input class="form-control-line"></td><td><input class="form-control-line"></td></tr>
+</tbody>
+</table>
+
+<!-- 2. OUT-OF-AREA & LOCAL -->
+<div class="sec-title">2. Key Emergency Contacts</div>
+<div class="row g-3 mb-1">
+<div class="col-md-6">
+<div class="field-label">Out-of-State Check-In Contact (long-distance texts often work when local calls jam)</div>
+<input class="form-control-line mb-1" placeholder="Name &amp; relationship">
+<input class="form-control-line" placeholder="Phone / Email">
+</div>
+<div class="col-md-6">
+<div class="field-label">Local Neighbor / Trusted Friend</div>
+<input class="form-control-line mb-1" placeholder="Name &amp; address">
+<input class="form-control-line" placeholder="Phone / Radio info">
+</div>
+</div>
+
+<!-- 3. MEETING PLACES -->
+<div class="sec-title">3. Family Meeting Places</div>
+<div class="row g-3">
+<div class="col-md-4">
+<div class="field-label">Right Outside Home (fire)</div>
+<input class="form-control-line" placeholder="e.g., Mailbox / neighbor's driveway">
+</div>
+<div class="col-md-4">
+<div class="field-label">Neighborhood Spot</div>
+<input class="form-control-line" placeholder="e.g., Park / church / school">
+</div>
+<div class="col-md-4">
+<div class="field-label">Out-of-Area Backup</div>
+<input class="form-control-line" placeholder="e.g., Relative's house / city">
+</div>
+</div>
+
+<!-- 4. LAYERED COMMS -->
+<div class="sec-title">4. Our Communication Layers (in order of use)</div>
+<table class="plan-table">
+<thead>
+<tr><th style="width:24%">Layer</th><th style="width:40%">Channel / Frequency / App</th><th style="width:20%">Callsign / Group</th><th style="width:16%">Check-In Time</th></tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. Cell / Wi-Fi Calling</strong></td>
+<td><input class="form-control-line" placeholder="SMS / group chat / Wi-Fi network"></td>
+<td><input class="form-control-line" placeholder="All enabled?"></td>
+<td><input class="form-control-line" placeholder="e.g., Top of hr"></td>
+</tr>
+<tr>
+<td><strong>2. Mesh (No-license text)</strong></td>
+<td><input class="form-control-line" placeholder="MeshCore channel / room"></td>
+<td><input class="form-control-line" placeholder="Group / node name"></td>
+<td><input class="form-control-line"></td>
+</tr>
+<tr>
+<td><strong>3. GMRS (Family voice)</strong></td>
+<td><input class="form-control-line" placeholder="Primary ch / backup ch"></td>
+<td><input class="form-control-line" placeholder="Family callsign"></td>
+<td><input class="form-control-line"></td>
+</tr>
+<tr>
+<td><strong>4. Ham Radio (Long range)</strong></td>
+<td><input class="form-control-line" placeholder="Simplex / local repeater + tone"></td>
+<td><input class="form-control-line" placeholder="Callsign(s)"></td>
+<td><input class="form-control-line"></td>
+</tr>
+<tr>
+<td><strong>5. Satellite / Internet</strong></td>
+<td><input class="form-control-line" placeholder="Starlink / power station / hotspot"></td>
+<td><input class="form-control-line" placeholder="Location stored"></td>
+<td><input class="form-control-line"></td>
+</tr>
+</tbody>
+</table>
+
+<!-- 5. READINESS CHECKLIST -->
+<div class="sec-title">5. Quick Readiness Checklist</div>
+<div class="d-flex flex-wrap gap-y-2 mt-1">
+<label class="check-box-line"><input type="checkbox"> Wi-Fi Calling enabled on all phones</label>
+<label class="check-box-line"><input type="checkbox"> Spare batteries / power banks charged</label>
+<label class="check-box-line"><input type="checkbox"> Printed copy in cars &amp; go-bags</label>
+<label class="check-box-line"><input type="checkbox"> Kids know out-of-state contact &amp; meeting spots</label>
+<label class="check-box-line"><input type="checkbox"> Radios tested &amp; programmed</label>
+<label class="check-box-line"><input type="checkbox"> Short check-in script practiced</label>
+</div>
+
+<!-- 6. QUICK TIPS -->
+<div class="row g-3 mt-2">
+<div class="col-md-6">
+<div class="p-2 border rounded-2 h-100 small">
+<strong>If networks are jammed:</strong>
+<ul class="mb-0 ps-3">
+<li>Send a <strong>short text</strong> ("Safe at home") instead of calling.</li>
+<li>Limit calls so lines stay open for emergencies.</li>
+<li>Check in with your out-of-state contact once, then conserve battery.</li>
+</ul>
+</div>
+</div>
+<div class="col-md-6">
+<div class="p-2 border rounded-2 h-100 small">
+<strong>Important reminders:</strong>
+<ul class="mb-0 ps-3">
+<li>Always call <strong>911</strong> first if phone service is working.</li>
+<li>Put phones in Low Power Mode if electricity is out.</li>
+<li>Know where your radio, spare batteries, and flashlight live.</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="text-center text-secondary small mt-3 pt-2 border-top">
+Killian Labs Emergency Comms Hub &middot; <strong>killianlabs.com/comms/</strong>
+</div>
+</main>
+
+<script>
+function clearPlan(){
+  document.querySelectorAll('main input[type="text"], main input:not([type])').forEach(function(i){i.value='';});
+  document.querySelectorAll('main input[type="checkbox"]').forEach(function(c){c.checked=false;});
+}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
