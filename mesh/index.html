@@ -43,6 +43,15 @@ section.blk{padding:40px 0}
 .hidden{display:none!important}
 .big-ico{font-size:2rem;color:#1b6b4a}
 .btn{white-space:normal}
+.audio-card{background:#f4fbf7;border:1px solid #d2eadc;border-radius:12px;padding:16px}
+.audio-card .play-btn{background:#1b6b4a;border:0;color:#fff;width:48px;height:48px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:1.35rem;transition:background .15s,transform .1s}
+.audio-card .play-btn:hover{background:#145238;transform:scale(1.04)}
+.audio-card .ctrl-btn{border:1px solid #b7d7c5;color:#1b6b4a;background:#fff;font-weight:600}
+.audio-card .ctrl-btn:hover{background:#1b6b4a;color:#fff;border-color:#1b6b4a}
+.audio-card .form-range::-webkit-slider-thumb{background:#1b6b4a}
+.audio-card .form-range::-moz-range-thumb{background:#1b6b4a}
+.audio-card .form-range::-webkit-slider-runnable-track{background:#cfe5d8}
+.audio-card .form-range::-moz-range-track{background:#cfe5d8}
 @media (max-width:576px){.stat b{font-size:1.3rem}.btn-lg{width:100%}}
 </style>
 </head>
@@ -168,6 +177,28 @@ section.blk{padding:40px 0}
 </div></header>
 
 <section class="blk"><div class="container">
+<div class="audio-card shadow-sm mb-4">
+<div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+<div>
+<div class="small fw-semibold text-uppercase" style="color:#1b6b4a;letter-spacing:.04em"><i class="bi bi-headphones me-1"></i>Audio Getting Started Guide</div>
+<h5 class="mb-0 fw-bold">Off-Grid Texting With MeshCore Radios</h5>
+<div class="small text-secondary">Quick ~6 min overview generated from this guide &middot; listen while you set up your radio</div>
+</div>
+<a class="btn btn-sm ctrl-btn" href="audio/meshcore-getting-started.m4a" download="Off_Grid_Texting_With_MeshCore_Radios.m4a" title="Download audio guide"><i class="bi bi-download me-1"></i>Download</a>
+</div>
+<audio id="meshAudio" src="audio/meshcore-getting-started.m4a" preload="metadata" style="display:none"></audio>
+<div class="d-flex align-items-center justify-content-center gap-2 mb-3">
+<button type="button" id="meshBackBtn" class="btn btn-sm ctrl-btn" title="Back 15 seconds" aria-label="Rewind 15 seconds"><i class="bi bi-rewind-fill me-1"></i>15s</button>
+<button type="button" id="meshPlayBtn" class="play-btn" title="Play / Pause" aria-label="Play audio guide"><i class="bi bi-play-fill"></i></button>
+<button type="button" id="meshFwdBtn" class="btn btn-sm ctrl-btn" title="Forward 15 seconds" aria-label="Fast forward 15 seconds">15s<i class="bi bi-fast-forward-fill ms-1"></i></button>
+</div>
+<div class="d-flex align-items-center gap-2">
+<span id="meshCurTime" class="small fw-semibold text-dark" style="min-width:38px">0:00</span>
+<input type="range" id="meshProgress" class="form-range flex-grow-1" min="0" max="1000" value="0" step="0.5" aria-label="Audio progress">
+<span id="meshDurTime" class="small fw-semibold text-dark" style="min-width:38px;text-align:right">0:00</span>
+<button type="button" id="meshSpeedBtn" class="btn btn-sm ctrl-btn" style="min-width:54px" title="Change playback speed" aria-label="Playback speed">1x</button>
+</div>
+</div>
 <div class="step"><div class="num">1</div><div><h5 class="mb-1">Join the community</h5><p class="mb-2">Meet local operators and find activity near you.</p><a class="btn btn-sm btn-outline-success" href="https://discord.gg/qmeeRPkq3g" target="_blank" rel="noopener"><i class="bi bi-discord me-1"></i>Join the Discord</a></div></div>
 <div class="step"><div class="num">2</div><div><h5 class="mb-1">Choose a radio</h5><p class="mb-2">Pick a compatible handheld or build your own node. Buy the US 915 MHz version.</p><a class="btn btn-sm btn-outline-success" href="https://mwmesh.com/devices.html" target="_blank" rel="noopener"><i class="bi bi-cpu me-1"></i>See supported devices</a></div></div>
 <div class="step"><div class="num">3</div><div><h5 class="mb-1">Install MeshCore</h5><p class="mb-2">Flash the firmware from a supported web browser such as Chrome or Edge.</p><a class="btn btn-sm btn-outline-success" href="https://mwmesh.com/flash.html" target="_blank" rel="noopener"><i class="bi bi-lightning-charge me-1"></i>Open the flasher</a></div></div>
@@ -774,6 +805,32 @@ Broadcasts locally, and <strong>every repeater that hears it rebroadcasts it</st
   }
 
   var gc=document.getElementById('goconnect');if(gc)gc.addEventListener('click',function(e){e.preventDefault();document.getElementById('connect').scrollIntoView({behavior:'smooth'})});
+  (function initMeshAudio(){
+    var audio=document.getElementById('meshAudio');
+    var playBtn=document.getElementById('meshPlayBtn');
+    var backBtn=document.getElementById('meshBackBtn');
+    var fwdBtn=document.getElementById('meshFwdBtn');
+    var prog=document.getElementById('meshProgress');
+    var curEl=document.getElementById('meshCurTime');
+    var durEl=document.getElementById('meshDurTime');
+    var speedBtn=document.getElementById('meshSpeedBtn');
+    if(!audio||!playBtn)return;
+    var speeds=[1,1.25,1.5,1.75,2],si=0,seeking=false;
+    function fmt(t){if(!isFinite(t)||t<0)return '0:00';var m=Math.floor(t/60),s=Math.floor(t%60);return m+':'+(s<10?'0':'')+s}
+    function setIcon(playing){playBtn.innerHTML=playing?'<i class="bi bi-pause-fill"></i>':'<i class="bi bi-play-fill"></i>';playBtn.setAttribute('aria-label',playing?'Pause audio guide':'Play audio guide')}
+    try{var saved=parseFloat(localStorage.getItem('audioPlaybackSpeed'));var idx=speeds.indexOf(saved);if(idx!==-1){si=idx;audio.playbackRate=speeds[si];speedBtn.textContent=speeds[si]+'x'}}catch(e){}
+    playBtn.addEventListener('click',function(){if(audio.paused){audio.play()}else{audio.pause()}});
+    audio.addEventListener('play',function(){setIcon(true)});
+    audio.addEventListener('pause',function(){setIcon(false)});
+    audio.addEventListener('ended',function(){setIcon(false)});
+    audio.addEventListener('loadedmetadata',function(){durEl.textContent=fmt(audio.duration)});
+    audio.addEventListener('timeupdate',function(){if(!seeking&&isFinite(audio.duration)&&audio.duration>0){prog.value=(audio.currentTime/audio.duration)*1000;curEl.textContent=fmt(audio.currentTime)}});
+    backBtn.addEventListener('click',function(){audio.currentTime=Math.max(0,(audio.currentTime||0)-15);backBtn.blur()});
+    fwdBtn.addEventListener('click',function(){var d=isFinite(audio.duration)?audio.duration:0;audio.currentTime=Math.min(d,(audio.currentTime||0)+15);fwdBtn.blur()});
+    prog.addEventListener('input',function(){seeking=true;if(isFinite(audio.duration)&&audio.duration>0){curEl.textContent=fmt((prog.value/1000)*audio.duration)}});
+    prog.addEventListener('change',function(){if(isFinite(audio.duration)&&audio.duration>0){audio.currentTime=(prog.value/1000)*audio.duration}seeking=false});
+    speedBtn.addEventListener('click',function(){si=(si+1)%speeds.length;audio.playbackRate=speeds[si];speedBtn.textContent=speeds[si]+'x';try{localStorage.setItem('audioPlaybackSpeed',String(speeds[si]))}catch(e){}speedBtn.blur()});
+  })();
   window.addEventListener('hashchange',route);
   route();
 })();
