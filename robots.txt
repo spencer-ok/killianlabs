@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://killianlabs.com/sitemap.xml
