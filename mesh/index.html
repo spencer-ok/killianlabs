@@ -563,14 +563,31 @@ section.blk{padding:40px 0}
     }else{hp.body.appendChild(el('p','mb-0 text-secondary','Names will be listed here soon.'))}
     v.appendChild(hp.card);
 
-    var allDev=c.devices||[],radios=allDev.filter(function(x){return x.type!=='repeater'}),reps=allDev.filter(function(x){return x.type==='repeater'});
+    var DEFAULT_DEVICES=[
+      {name:'Heltec V3',role:'Starter node',why:'Affordable and popular. Built-in screen and Bluetooth—a solid first radio for a household.',url:'https://mwmesh.com/devices.html',label:'Where to buy'},
+      {name:'WisMesh Pocket',role:'Pocket node',why:'Compact with a built-in battery and e-ink screen. Easy to carry or keep in a go-bag.',url:'https://mwmesh.com/devices.html',label:'Where to buy'},
+      {name:'LilyGo T-Deck Plus',role:'No-phone option',why:'Built-in keyboard and touchscreen—sends and reads messages without a phone.',url:'https://mwmesh.com/devices.html',label:'Where to buy'},
+      {name:'SenseCAP Solar Node P1',role:'Repeater',why:'Solar powered and weatherproof. Built for outdoors on a roof or ridge.',url:'https://mwmesh.com/devices.html',label:'Where to buy',type:'repeater'}
+    ];
+    var allDev=(c.devices&&c.devices.length)?c.devices:DEFAULT_DEVICES,radios=allDev.filter(function(x){return x.type!=='repeater'}),reps=allDev.filter(function(x){return x.type==='repeater'});
+    function addBuyLinks(x,box){
+      var links=[];
+      if(x.url&&safeUrl(x.url))links.push({url:x.url,label:x.label||'Buy / View'});
+      if(Array.isArray(x.buyLinks)){x.buyLinks.forEach(function(b){if(b&&b.url&&safeUrl(b.url))links.push({url:b.url,label:b.label||'Buy'})})}
+      if(links.length){
+        var bw=el('div','mt-2 d-flex flex-wrap gap-1');
+        links.forEach(function(b){bw.appendChild(link(b.label,b.url,'btn btn-outline-success btn-sm','cart'))});
+        box.appendChild(bw);
+      }
+    }
     function devCards(list,box){
       var row=el('div','row g-3');
       list.forEach(function(x){
-        var col=el('div','col-md-6'),bx=el('div','border rounded p-3 h-100');
+        var col=el('div','col-md-6'),bx=el('div','border rounded p-3 h-100 d-flex flex-column');
         bx.appendChild(el('div','fw-bold',x.name));
         bx.appendChild(el('div','small text-success mb-1',x.role));
-        bx.appendChild(el('div','small text-secondary',x.why));
+        bx.appendChild(el('div','small text-secondary flex-grow-1',x.why));
+        addBuyLinks(x,bx);
         col.appendChild(bx);row.appendChild(col);
       });
       box.appendChild(row);
@@ -598,7 +615,7 @@ section.blk{padding:40px 0}
           var nm=el('div','fw-bold',x.name);nm.appendChild(el('span','badge text-bg-light border ms-2','Example'));bx.appendChild(nm);
           bx.appendChild(el('div','small text-success mb-1',[x.role,x.price].filter(Boolean).join(' - ')));
           bx.appendChild(el('div','small text-secondary mb-2',x.why));
-          if(x.url&&safeUrl(x.url))bx.appendChild(link(x.label||'View',x.url,'btn btn-outline-success btn-sm','box-arrow-up-right'));
+          addBuyLinks(x,bx);
           col.appendChild(bx);arow.appendChild(col);
         });
         d.body.appendChild(arow);
@@ -663,21 +680,29 @@ section.blk{padding:40px 0}
   }
 
   function buildLock(body,c,code){
+    var sKey='meshcore_code_'+c.id;
+    function getSaved(){try{return localStorage.getItem(sKey)||''}catch(e){return ''}}
+    function saveCode(v){try{localStorage.setItem(sKey,v)}catch(e){}}
+    function clearCode(){try{localStorage.removeItem(sKey)}catch(e){}}
     var form=el('form'),p=el('p','text-secondary','Enter the access code for this group. Access codes can be obtained from the Group Admin.');
     var inp=el('input','form-control form-control-lg mb-2');inp.id='code';inp.placeholder='XXXX-XXXX-XXXX-XXXX';inp.autocomplete='off';inp.spellcheck=false;inp.setAttribute('autocapitalize','characters');
     var btn=el('button','btn btn-success btn-lg w-100');btn.type='submit';btn.appendChild(ico('unlock'));btn.appendChild(document.createTextNode('Unlock channels'));
     var err=el('div','alert alert-danger mt-3 hidden');
     form.appendChild(p);form.appendChild(inp);form.appendChild(btn);form.appendChild(err);body.appendChild(form);
-    form.addEventListener('submit',function(e){e.preventDefault();tryUnlock(inp.value)});
-    function tryUnlock(raw){
+    form.addEventListener('submit',function(e){e.preventDefault();tryUnlock(inp.value,false)});
+    function tryUnlock(raw,fromSaved){
       var k=norm(raw);err.classList.add('hidden');
-      if(k.length<16){err.textContent='The code is too short.';err.classList.remove('hidden');return}
+      if(k.length<16){if(!fromSaved){err.textContent='The code is too short.';err.classList.remove('hidden')}return}
       decrypt(c.lock,k).then(function(obj){
+        saveCode(k);
         history.replaceState(null,'','#c/'+c.id); // drop the code from the address bar
-        body.textContent='';renderChannels(body,obj);
-      },function(){err.textContent='That code did not work. Check it and try again.';err.classList.remove('hidden')});
+        body.textContent='';renderChannels(body,obj,function(){clearCode();body.textContent='';buildLock(body,c,'')});
+      },function(){
+        if(fromSaved){clearCode()}else{err.textContent='That code did not work. Check it and try again.';err.classList.remove('hidden')}
+      });
     }
-    if(code){inp.value=code;tryUnlock(code)}
+    var initCode=code||getSaved();
+    if(initCode){if(code)inp.value=code;tryUnlock(initCode,!code)}
   }
 
   async function decrypt(L,code){
@@ -687,7 +712,7 @@ section.blk{padding:40px 0}
     return JSON.parse(new TextDecoder().decode(buf));
   }
 
-  function renderChannels(body,obj){
+  function renderChannels(body,obj,onForget){
     (obj.channels||[]).forEach(function(c){
       var r=el('div','border rounded p-3 mb-2');
       var t=el('div','fw-bold',c.name);if(c.audience){var a=el('span','badge text-bg-light border ms-2',c.audience);t.appendChild(a)}
@@ -715,6 +740,12 @@ section.blk{padding:40px 0}
       body.appendChild(r);
     });
     body.appendChild(el('div','small text-secondary mt-2','In the MeshCore app, add each channel with this name and key. Do not share these outside your group.'));
+    if(onForget){
+      var fw=el('div','d-flex justify-content-between align-items-center flex-wrap gap-2 mt-3 pt-2 border-top');
+      fw.appendChild(el('span','small text-secondary','Remembered in this browser so you don\'t have to re-enter the code.'));
+      var fb=el('button','btn btn-outline-secondary btn-sm');fb.type='button';fb.appendChild(ico('lock'));fb.appendChild(document.createTextNode('Lock & forget code'));
+      fb.onclick=onForget;fw.appendChild(fb);body.appendChild(fw);
+    }
   }
 
   var gc=document.getElementById('goconnect');if(gc)gc.addEventListener('click',function(e){e.preventDefault();document.getElementById('connect').scrollIntoView({behavior:'smooth'})});
