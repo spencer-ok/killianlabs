@@ -249,34 +249,20 @@ section.blk{padding:40px 0}
 <header class="hero2"><div class="container">
 <span class="chip"><i class="bi bi-lightbulb"></i>Real-world MeshCore tips</span>
 <h2 class="hero2-title">Pro Tips &amp; Tools</h2>
-<p class="sub mt-2 mb-0">Keep your radio quiet, protect limited device memory, organize your channels, and test your signal without cluttering public chats.</p>
+<p class="sub mt-2 mb-3">Five quick guides to organize channels, save device memory, quiet notifications, test your signal, and upgrade your antenna.</p>
+<div class="d-flex flex-wrap justify-content-center gap-2">
+<button type="button" class="btn btn-sm btn-outline-success rounded-pill" onclick="document.getElementById('channels').scrollIntoView({behavior:'smooth'})">Channels &amp; contacts</button>
+<button type="button" class="btn btn-sm btn-outline-success rounded-pill" onclick="document.getElementById('retention').scrollIntoView({behavior:'smooth'})">Notifications &amp; retention</button>
+<button type="button" class="btn btn-sm btn-outline-success rounded-pill" onclick="document.getElementById('testing').scrollIntoView({behavior:'smooth'})">Signal testing</button>
+<button type="button" class="btn btn-sm btn-outline-success rounded-pill" onclick="document.getElementById('antennas').scrollIntoView({behavior:'smooth'})">Antennas</button>
+<button type="button" class="btn btn-sm btn-outline-success rounded-pill" onclick="document.getElementById('essentials').scrollIntoView({behavior:'smooth'})">Setup essentials</button>
+</div>
 </div></header>
 
 <section class="blk"><div class="container">
-<h2 class="fw-bold mb-1"><i class="bi bi-bell text-success me-2"></i>Notifications &amp; Contact Management</h2>
-<p class="text-secondary mb-3">Especially helpful on smaller, lower-cost MeshCore radios where onboard memory is limited:</p>
-<div class="row g-3 mb-4">
-<div class="col-md-6"><div class="card hcard"><div class="card-body">
-<h6 class="fw-bold text-success mb-2"><i class="bi bi-bell me-1"></i>Notifications &amp; noise control</h6>
-<ul class="small mb-0">
-<li class="mb-2"><strong>Limit notifications to <code>@mentions</code>:</strong> Mute constant chatter on busy public channels so your phone only buzzes when someone directly mentions your node or sends a DM.</li>
-<li class="mb-2"><strong>Silence background advert spam:</strong> If your phone or watch buzzes constantly from distant nodes discovering you, tightening auto-add settings cuts down the noise right away.</li>
-<li><strong>Name your node clearly:</strong> Set a recognizable name (first name, handle, or callsign) so people know who to mention.</li>
-</ul>
-</div></div></div>
-<div class="col-md-6"><div class="card hcard"><div class="card-body">
-<h6 class="fw-bold text-success mb-2"><i class="bi bi-person-lines-fill me-1"></i>Contact management &amp; device storage</h6>
-<ul class="small mb-0">
-<li class="mb-2"><strong>Watch the ~350-contact limit:</strong> Smaller MeshCore radios have limited memory. Leaving auto-add wide open fills the list quickly and can overwrite older contacts.</li>
-<li class="mb-2"><strong>Turn off auto-add (or limit hops):</strong> Disable auto-adding unknown nodes—or cap it to <strong>≤ 2 hops</strong>—and add contacts manually from <em>Discovered Contacts</em>. Note: you <strong>don't</strong> need a repeater saved in your contacts for it to relay your messages!</li>
-<li><strong>Favorite important nodes &amp; prune regularly:</strong> Mark family, group admins, and key local repeaters as <strong>Favorites</strong> so they aren't purged when memory fills up, and delete stale entries periodically.</li>
-</ul>
-</div></div></div>
-</div>
-
-<h2 class="fw-bold mb-1" id="channels"><i class="bi bi-chat-dots text-success me-2"></i>Types of channels</h2>
-<p class="text-secondary mb-3">MeshCore has three ways to organize group chats. Choose the one that matches who should see your messages:</p>
-<div class="row g-3 mb-4">
+<h2 class="fw-bold mb-1" id="channels"><i class="bi bi-chat-dots text-success me-2"></i>Channels &amp; contacts</h2>
+<p class="text-secondary mb-3">MeshCore has three ways to organize group chats, plus simple QR-based contact adding so you can keep your contact list clean:</p>
+<div class="row g-3 mb-3">
 <div class="col-md-4"><div class="card hcard"><div class="card-body">
 <h5 class="mb-2"><i class="bi bi-globe text-success me-2"></i>Public channel</h5>
 <p class="small mb-0">Built in by default with a shared, well-known key. Everyone on the local mesh can read and reply here. Best for general hellos and checking local activity.</p>
@@ -291,8 +277,45 @@ section.blk{padding:40px 0}
 </div></div></div>
 </div>
 
-<h2 class="fw-bold mb-1"><i class="bi bi-list-check text-success me-2"></i>Step-by-step "Try it" guides</h2>
-<p class="text-secondary mb-3">Quick walkthroughs for the most common MeshCore tasks:</p>
+<div class="row g-3 mb-4">
+<div class="col-md-4"><div class="card hcard border-0 shadow-sm" style="border-left:4px solid #1b6b4a!important;background:#f4fbf7"><div class="card-body">
+<h5 class="fw-bold mb-2" style="color:#1b6b4a"><i class="bi bi-terminal me-2"></i>Join a hashtag channel (<code>#test</code>)</h5>
+<ol class="small mb-2">
+<li>Open the MeshCore app while connected to your radio.</li>
+<li>Tap the menu (<strong>⋮</strong>) → <strong>Add Channel</strong> (or <strong>Manage channels</strong>).</li>
+<li>Choose <strong>Join a Hashtag Channel</strong>.</li>
+<li>Type <code>#test</code> and tap <strong>Join Channel</strong>, then send a brief test message to confirm you're getting out without cluttering the main Public channel.</li>
+</ol>
+<p class="small text-secondary mb-0">More info: <a href="https://mwmesh.com/setup.html" target="_blank" rel="noopener">MountainWest Mesh Setup</a> · <a href="https://mwmesh.com/settings.html" target="_blank" rel="noopener">Regional Settings</a> · <a href="https://meshcore.io/" target="_blank" rel="noopener">meshcore.io</a></p>
+</div></div></div>
+
+<div class="col-md-4"><div class="card hcard border-0 shadow-sm" style="border-left:4px solid #1b6b4a!important;background:#f4fbf7"><div class="card-body">
+<h5 class="fw-bold mb-2" style="color:#1b6b4a"><i class="bi bi-shield-lock me-2"></i>Add a private channel</h5>
+<ol class="small mb-2">
+<li>Go to the <strong>Channels</strong> tab at the bottom of the app.</li>
+<li>Tap the <strong>+</strong> button to add/join a channel.</li>
+<li>Choose <strong>Scan a QR Code</strong> (<code>meshcore://channel/add?...</code>)—or enter the exact channel <strong>name</strong> and <strong>32-character hex secret key</strong> from your group admin.</li>
+<li>Save to add the encrypted group chat to your radio.</li>
+</ol>
+<p class="small text-secondary mb-0">Already part of a group? Open the <a href="#groups"><strong>Groups</strong></a> tab to grab your group's private channel keys and QR codes.</p>
+</div></div></div>
+
+<div class="col-md-4"><div class="card hcard border-0 shadow-sm" style="border-left:4px solid #1b6b4a!important;background:#f4fbf7"><div class="card-body">
+<h5 class="fw-bold mb-2" style="color:#1b6b4a"><i class="bi bi-person-plus me-2"></i>Add a contact manually</h5>
+<ol class="small mb-2">
+<li>Go to the <strong>Contacts</strong> tab at the bottom of the app.</li>
+<li>Tap the menu (<strong>⋮</strong>) in the top-right → <strong>Add Contact</strong>.</li>
+<li>Pick <strong>Scan QR Code</strong> (or import a saved QR image from your gallery / paste their key).</li>
+<li>Point your camera at the other person's Contact QR code to save them.</li>
+</ol>
+<p class="small text-secondary mb-0">Tip: Both people should add each other for reliable DMs—and mark family or group admins as <strong>Favorites</strong> so they aren't purged at the ~350-contact limit.</p>
+</div></div></div>
+</div>
+
+<div class="alert alert-light border mb-4 small"><i class="bi bi-person-lines-fill text-success me-1"></i><strong>Protecting limited contact memory (~350 contacts):</strong> Smaller MeshCore radios fill up fast if auto-add is left wide open—overwriting older contacts and causing advert buzz. <strong>Turn off auto-add</strong> (or cap it at <strong>≤ 2 hops</strong>) and add nodes manually from <em>Discovered Contacts</em>. You <strong>don't</strong> need a repeater saved in your contacts for it to relay your messages.</div>
+
+<h2 class="fw-bold mb-1" id="retention"><i class="bi bi-trash3 text-success me-2"></i>Notifications &amp; message retention</h2>
+<p class="text-secondary mb-3">Cut down alert fatigue and keep busy channels from filling up your device's message storage:</p>
 <div class="row g-3 mb-4">
 <div class="col-md-6"><div class="card hcard border-0 shadow-sm" style="border-left:4px solid #1b6b4a!important;background:#f4fbf7"><div class="card-body">
 <h5 class="fw-bold mb-2" style="color:#1b6b4a"><i class="bi bi-bell-slash me-2"></i>Control notifications (global &amp; per-channel)</h5>
@@ -310,39 +333,6 @@ section.blk{padding:40px 0}
 </div></div></div>
 
 <div class="col-md-6"><div class="card hcard border-0 shadow-sm" style="border-left:4px solid #1b6b4a!important;background:#f4fbf7"><div class="card-body">
-<h5 class="fw-bold mb-2" style="color:#1b6b4a"><i class="bi bi-terminal me-2"></i>Join a hashtag channel (<code>#test</code>)</h5>
-<ol class="small mb-2">
-<li>Open the MeshCore app while connected to your radio.</li>
-<li>Tap the menu (<strong>⋮</strong>) → <strong>Add Channel</strong> (or <strong>Manage channels</strong>).</li>
-<li>Choose <strong>Join a Hashtag Channel</strong>.</li>
-<li>Type <code>#test</code> and tap <strong>Join Channel</strong>, then send a brief test message to confirm you're getting out without cluttering the main Public channel.</li>
-</ol>
-<p class="small text-secondary mb-0">More info: <a href="https://mwmesh.com/setup.html" target="_blank" rel="noopener">MountainWest Mesh Setup</a> · <a href="https://mwmesh.com/settings.html" target="_blank" rel="noopener">Regional Settings</a> · <a href="https://meshcore.io/" target="_blank" rel="noopener">meshcore.io</a></p>
-</div></div></div>
-
-<div class="col-md-6"><div class="card hcard border-0 shadow-sm" style="border-left:4px solid #1b6b4a!important;background:#f4fbf7"><div class="card-body">
-<h5 class="fw-bold mb-2" style="color:#1b6b4a"><i class="bi bi-person-plus me-2"></i>Add a contact manually</h5>
-<ol class="small mb-2">
-<li>Go to the <strong>Contacts</strong> tab at the bottom of the app.</li>
-<li>Tap the menu (<strong>⋮</strong>) in the top-right → <strong>Add Contact</strong>.</li>
-<li>Pick <strong>Scan QR Code</strong> (or import a saved QR image from your gallery / paste their key).</li>
-<li>Point your camera at the other person's Contact QR code to save them.</li>
-</ol>
-<p class="small text-secondary mb-0">Tip: Both people should add each other for reliable DMs—and mark family or group admins as <strong>Favorites</strong> so they aren't purged at the ~350-contact limit.</p>
-</div></div></div>
-
-<div class="col-md-6"><div class="card hcard border-0 shadow-sm" style="border-left:4px solid #1b6b4a!important;background:#f4fbf7"><div class="card-body">
-<h5 class="fw-bold mb-2" style="color:#1b6b4a"><i class="bi bi-shield-lock me-2"></i>Add a private channel</h5>
-<ol class="small mb-2">
-<li>Go to the <strong>Channels</strong> tab at the bottom of the app.</li>
-<li>Tap the <strong>+</strong> button to add/join a channel.</li>
-<li>Choose <strong>Scan a QR Code</strong> (<code>meshcore://channel/add?...</code>)—or enter the exact channel <strong>name</strong> and <strong>32-character hex secret key</strong> from your group admin.</li>
-<li>Save to add the encrypted group chat to your radio.</li>
-</ol>
-<p class="small text-secondary mb-0">Already part of a group? Open the <a href="#groups"><strong>Groups</strong></a> tab to grab your group's private channel keys and QR codes.</p>
-</div></div></div>
-
-<div class="col-12"><div class="card border-0 shadow-sm" style="border-left:4px solid #1b6b4a!important;background:#f4fbf7"><div class="card-body">
 <h5 class="fw-bold mb-2" style="color:#1b6b4a"><i class="bi bi-trash3 me-2"></i>Set message retention (keep storage clean)</h5>
 <p class="small mb-2">If you leave a node powered on 24/7, busy channels like <strong>Public</strong> can fill up your message storage quickly. Setting an automatic retention window (e.g., <strong>3 days</strong> on Public) keeps old chatter cleared out automatically <em>(MeshCore app v1.46.0+)</em>:</p>
 <ol class="small mb-2">
@@ -355,7 +345,7 @@ section.blk{padding:40px 0}
 </div></div></div>
 </div>
 
-<h2 class="fw-bold mb-1"><i class="bi bi-signpost-split text-success me-2"></i>Testing your signal: Ping &amp; Trace Path</h2>
+<h2 class="fw-bold mb-1" id="testing"><i class="bi bi-signpost-split text-success me-2"></i>Testing your signal: Ping &amp; Trace Path</h2>
 <p class="text-secondary mb-3">Check your link cleanly without spamming a group channel:</p>
 <div class="card border-0 shadow-sm mb-4" style="border-left:4px solid #1b6b4a!important;background:#f4fbf7"><div class="card-body">
 <ul class="small mb-2">
@@ -399,9 +389,10 @@ section.blk{padding:40px 0}
 </ul>
 </div></div>
 
-<div class="card border-0 shadow-sm"><div class="card-body">
+<div class="card border-0 shadow-sm" id="essentials"><div class="card-body">
 <h6 class="fw-bold text-success mb-2"><i class="bi bi-tools me-1"></i>Other setup essentials</h6>
 <ul class="small mb-0">
+<li class="mb-1"><strong>Name your node clearly:</strong> Set a recognizable name (first name, handle, or callsign) in app settings so neighbors know who's talking and who to <code>@mention</code>.</li>
 <li class="mb-1"><strong>Blank contact list at first?</strong> MeshCore stays quiet by default. Send a manual <strong>Advert</strong> in the app to announce yourself to nearby nodes.</li>
 <li><strong>Headless Bluetooth PIN:</strong> Boards without a screen usually use <code>123456</code> as the default pairing PIN. Always use the <strong>MeshCore</strong> app (not Meshtastic).</li>
 </ul>
