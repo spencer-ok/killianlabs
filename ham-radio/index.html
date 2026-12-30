@@ -256,6 +256,60 @@ section.blk{padding:40px 0}
 <div class="step"><div class="num">5</div><div><h5 class="mb-1">Upgrade your antenna &amp; backup power</h5><p class="mb-0">When you're ready for more range, pair a 12V mobile radio with an external J-Pole antenna and backup battery—and test it before you ever need it.</p></div></div>
 </div></div>
 
+<h2 class="fw-bold mb-1">Understanding simplex vs. repeaters</h2>
+<p class="text-secondary mb-3">Once you turn on a radio, nearly every voice conversation uses one of two setups. Knowing the difference makes programming and emergencies much easier.</p>
+<div class="row g-3 mb-3">
+<div class="col-md-6"><div class="card hcard"><div class="card-body">
+<h5 class="text-primary mb-2"><i class="bi bi-arrow-left-right me-2"></i>Simplex (radio to radio)</h5>
+<svg viewBox="0 0 300 90" class="w-100 mb-2" style="max-height:92px" role="img" aria-label="Simplex direct radio to radio diagram">
+  <rect x="8" y="28" width="56" height="44" rx="8" fill="#e8f2fc" stroke="#1976d2" stroke-width="2"/>
+  <text x="36" y="54" text-anchor="middle" font-size="11" font-weight="700" fill="#1558a0">Radio A</text>
+  <rect x="236" y="28" width="56" height="44" rx="8" fill="#e8f2fc" stroke="#1976d2" stroke-width="2"/>
+  <text x="264" y="54" text-anchor="middle" font-size="11" font-weight="700" fill="#1558a0">Radio B</text>
+  <line x1="72" y1="50" x2="228" y2="50" stroke="#1976d2" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <text x="150" y="39" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1558a0">Same frequency (e.g., 146.520 MHz)</text>
+  <text x="150" y="70" text-anchor="middle" font-size="9.5" fill="#6c757d">Direct path · No tower needed</text>
+</svg>
+<ul class="small mb-0">
+<li class="mb-1"><strong>How it works:</strong> Both radios listen and transmit on the <strong>exact same frequency</strong> (like the national 2m calling frequency, <code>146.520 MHz</code>).</li>
+<li class="mb-1"><strong>Strengths:</strong> Zero infrastructure needed—works even if every repeater loses power.</li>
+<li><strong>Limits:</strong> Mostly line-of-sight; hills, buildings, and indoor walls cut range sharply.</li>
+</ul>
+</div></div></div>
+<div class="col-md-6"><div class="card hcard"><div class="card-body">
+<h5 class="text-primary mb-2"><i class="bi bi-broadcast-pin me-2"></i>Repeater (via a high spot)</h5>
+<svg viewBox="0 0 300 90" class="w-100 mb-2" style="max-height:92px" role="img" aria-label="Repeater bouncing signal over a hill">
+  <path d="M90 82 L150 28 L210 82 Z" fill="#eef2f6" stroke="#b0bac5" stroke-width="1.5"/>
+  <line x1="150" y1="28" x2="150" y2="10" stroke="#1976d2" stroke-width="2.5"/>
+  <circle cx="150" cy="10" r="4" fill="#1976d2"/>
+  <text x="150" y="54" text-anchor="middle" font-size="9.5" font-weight="600" fill="#445">Repeater</text>
+  <rect x="8" y="42" width="52" height="36" rx="7" fill="#e8f2fc" stroke="#1976d2" stroke-width="2"/>
+  <text x="34" y="64" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1558a0">Radio A</text>
+  <rect x="240" y="42" width="52" height="36" rx="7" fill="#e8f2fc" stroke="#1976d2" stroke-width="2"/>
+  <text x="266" y="64" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1558a0">Radio B</text>
+  <path d="M62 46 Q95 14 143 11" fill="none" stroke="#1976d2" stroke-width="2" stroke-dasharray="5,3"/>
+  <path d="M157 11 Q205 14 238 46" fill="none" stroke="#198754" stroke-width="2"/>
+  <text x="95" y="16" text-anchor="middle" font-size="9" font-weight="600" fill="#1558a0">Input (TX)</text>
+  <text x="208" y="16" text-anchor="middle" font-size="9" font-weight="600" fill="#198754">Output (RX)</text>
+</svg>
+<ul class="small mb-0">
+<li class="mb-1"><strong>How it works:</strong> A station on a mountain or tall building receives your signal on one frequency and instantly re-transmits it at higher power on another.</li>
+<li class="mb-1"><strong>Strengths:</strong> Reaches across entire valleys and around hills using just a handheld.</li>
+<li><strong>Limits:</strong> Shares one channel with everyone else—and relies on the repeater having backup power.</li>
+</ul>
+</div></div></div>
+</div>
+
+<div class="card mb-4"><div class="card-body">
+<h6 class="fw-bold mb-2"><i class="bi bi-sliders text-primary me-1"></i>The 3 settings to program any repeater</h6>
+<div class="row g-2 small">
+<div class="col-md-4"><div class="p-2 bg-light rounded-2 h-100"><strong>1. Output frequency</strong><br>The main frequency you <em>listen</em> on (listed first in RepeaterBook).</div></div>
+<div class="col-md-4"><div class="p-2 bg-light rounded-2 h-100"><strong>2. Offset (+ or −)</strong><br>Shifts your transmit frequency automatically. Standard is <code>±0.6 MHz</code> on 2m and <code>±5.0 MHz</code> on 70cm.</div></div>
+<div class="col-md-4"><div class="p-2 bg-light rounded-2 h-100"><strong>3. PL / CTCSS tone</strong><br>A low, inaudible tone (e.g., <code>100.0 Hz</code>) that tells the repeater to open and ignore random static.</div></div>
+</div>
+<p class="small text-secondary mt-2 mb-0"><i class="bi bi-lightbulb me-1"></i><b>Emergency tip:</b> Pause a second before speaking on a repeater so others can break in—and if a repeater ever goes down, try the same frequency on <strong>simplex</strong> (no offset) to reach nearby neighbors directly.</p>
+</div></div>
+
 <h2 class="fw-bold mb-3">Helpful resources</h2>
 <div class="row g-3">
 <div class="col-md-4 col-sm-6"><a class="btn btn-outline-ham w-100 h-100 d-flex flex-column align-items-center justify-content-center py-3" href="https://noji.com/hamradio/hamradio.php" target="_blank" rel="noopener"><i class="bi bi-compass fs-4 mb-1"></i><b>noji.com</b><span class="small text-secondary">Beginner &amp; local reference</span></a></div>
