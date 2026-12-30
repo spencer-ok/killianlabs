@@ -237,6 +237,74 @@ section.blk{padding:40px 0}
 <li><strong>Match the band:</strong> Make sure the antenna is tuned for the band(s) you use (2m / 70cm) so your radio works efficiently and safely—and never transmit without an antenna attached.</li>
 </ul>
 </div></div>
+
+<div class="card border-0 shadow-sm mt-4"><div class="card-body">
+<h5 class="fw-bold mb-1"><i class="bi bi-plug text-primary me-2"></i>Common antenna connectors (quick visual guide)</h5>
+<p class="small text-secondary mb-3">Antenna connectors are one of the easiest things to order wrong. Look at the <strong>pin or hole</strong> (not just the threads): <strong>male = pin sticking out</strong>, <strong>female = recessed hole</strong>.</p>
+<div class="row g-3 text-center mb-3">
+<div class="col-6 col-md-3"><div class="p-2 bg-light rounded-3 h-100">
+<svg viewBox="0 0 120 76" class="w-100 mb-1" style="max-height:72px" role="img" aria-label="PL-259 UHF male connector">
+  <rect x="8" y="29" width="26" height="18" rx="2" fill="#495057"/>
+  <rect x="34" y="21" width="38" height="34" rx="3" fill="#adb5bd" stroke="#6c757d" stroke-width="1.5"/>
+  <line x1="42" y1="21" x2="42" y2="55" stroke="#6c757d" stroke-width="1"/>
+  <line x1="50" y1="21" x2="50" y2="55" stroke="#6c757d" stroke-width="1"/>
+  <line x1="58" y1="21" x2="58" y2="55" stroke="#6c757d" stroke-width="1"/>
+  <rect x="72" y="28" width="16" height="20" fill="#ced4da" stroke="#6c757d" stroke-width="1"/>
+  <rect x="88" y="34" width="24" height="8" rx="3" fill="#d4a017" stroke="#9e740b" stroke-width="1"/>
+  <text x="60" y="70" text-anchor="middle" font-size="9.5" font-weight="600" fill="#445">Thick center pin</text>
+</svg>
+<div class="small fw-bold">PL-259 <span class="text-muted fw-normal">(UHF Male)</span></div>
+<div class="small text-secondary">Coax cable plug (e.g., RG-213)</div>
+</div></div>
+<div class="col-6 col-md-3"><div class="p-2 bg-light rounded-3 h-100">
+<svg viewBox="0 0 120 76" class="w-100 mb-1" style="max-height:72px" role="img" aria-label="SO-239 UHF female connector">
+  <rect x="18" y="13" width="18" height="50" rx="2" fill="#adb5bd" stroke="#6c757d" stroke-width="1.5"/>
+  <rect x="36" y="22" width="44" height="32" rx="2" fill="#ced4da" stroke="#6c757d" stroke-width="1.5"/>
+  <line x1="46" y1="22" x2="46" y2="54" stroke="#6c757d" stroke-width="1"/>
+  <line x1="54" y1="22" x2="54" y2="54" stroke="#6c757d" stroke-width="1"/>
+  <line x1="62" y1="22" x2="62" y2="54" stroke="#6c757d" stroke-width="1"/>
+  <line x1="70" y1="22" x2="70" y2="54" stroke="#6c757d" stroke-width="1"/>
+  <rect x="74" y="33" width="10" height="10" rx="2" fill="#212529"/>
+  <text x="60" y="70" text-anchor="middle" font-size="9.5" font-weight="600" fill="#445">Center hole + flange</text>
+</svg>
+<div class="small fw-bold">SO-239 <span class="text-muted fw-normal">(UHF Female)</span></div>
+<div class="small text-secondary">Socket on radios &amp; J-Poles</div>
+</div></div>
+<div class="col-6 col-md-3"><div class="p-2 bg-light rounded-3 h-100">
+<svg viewBox="0 0 120 76" class="w-100 mb-1" style="max-height:72px" role="img" aria-label="SMA Male connector">
+  <rect x="26" y="28" width="28" height="20" rx="2" fill="#d4a017" stroke="#9e740b" stroke-width="1.5"/>
+  <rect x="54" y="25" width="22" height="26" rx="2" fill="#e6b83a" stroke="#9e740b" stroke-width="1.5"/>
+  <rect x="76" y="35" width="18" height="6" rx="2" fill="#9e740b"/>
+  <text x="60" y="70" text-anchor="middle" font-size="9.5" font-weight="600" fill="#445">Tiny center pin</text>
+</svg>
+<div class="small fw-bold">SMA-Male</div>
+<div class="small text-secondary">Pin sticking out (check table!)</div>
+</div></div>
+<div class="col-6 col-md-3"><div class="p-2 bg-light rounded-3 h-100">
+<svg viewBox="0 0 120 76" class="w-100 mb-1" style="max-height:72px" role="img" aria-label="SMA Female connector">
+  <rect x="26" y="28" width="28" height="20" rx="2" fill="#d4a017" stroke="#9e740b" stroke-width="1.5"/>
+  <rect x="54" y="27" width="28" height="22" rx="2" fill="#e6b83a" stroke="#9e740b" stroke-width="1.5"/>
+  <rect x="74" y="34" width="10" height="8" rx="2" fill="#212529"/>
+  <text x="60" y="70" text-anchor="middle" font-size="9.5" font-weight="600" fill="#445">Tiny center hole</text>
+</svg>
+<div class="small fw-bold">SMA-Female</div>
+<div class="small text-secondary">Recessed hole (check table!)</div>
+</div></div>
+</div>
+
+<p class="small mb-2"><strong>Easy memory trick for base/mobile cables:</strong> <strong>PL</strong>-259 = <strong>P</strong>lug (on the coax cable) · <strong>SO</strong>-239 = <strong>S</strong>ocket (on the back of the FT-2980R and many base antennas).</p>
+<div class="table-responsive"><table class="table table-sm mb-2 align-middle small">
+<thead class="table-light">
+<tr><th>Handheld Radio</th><th>Port on Radio Body</th><th>Antenna to Buy</th></tr>
+</thead>
+<tbody>
+<tr><td><b>Baofeng UV-5R</b></td><td><strong>SMA-Male</strong> (pin on radio)</td><td><strong>SMA-Female</strong> antenna</td></tr>
+<tr><td><b>Baofeng K5-Plus</b></td><td><strong>SMA-Female</strong> (hole on radio)</td><td><strong>SMA-Male</strong> antenna</td></tr>
+<tr><td><b>Yaesu FT-60R / FT-65R</b></td><td><strong>SMA-Female</strong> (hole on radio)</td><td><strong>SMA-Male</strong> antenna</td></tr>
+</tbody>
+</table></div>
+<p class="small text-secondary mb-0"><i class="bi bi-lightbulb me-1"></i><b>Bonus tip:</b> A small <strong>SMA-to-BNC adapter</strong> lets you twist antennas on and off in a second without wearing out tiny SMA threads.</p>
+</div></div>
 </div></section>
 
 <section class="blk bg-light"><div class="container">
