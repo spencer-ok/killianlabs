@@ -234,13 +234,12 @@ section.blk{padding:40px 0}
 </div></div>
 
 <div class="card border-0 shadow-sm mb-3" style="border-left:4px solid #1b6b4a!important;background:#f4fbf7"><div class="card-body">
-<h6 class="fw-bold mb-2" style="color:#1b6b4a"><i class="bi bi-signpost-split me-2"></i>How to use Trace Path (testing your signal)</h6>
-<p class="small mb-2"><strong>Trace Path</strong> is MeshCore's version of <code>traceroute</code>. It sends a quick test packet through a repeater (or to a contact) and shows you each hop and how cleanly your radio was heard.</p>
-<ol class="small mb-2">
-<li>Open the MeshCore app → tap the menu (<strong>⋮</strong>) → <strong>Tools → Trace Path</strong> (or long-press a contact and pick <em>Path Trace</em>).</li>
-<li>Choose a repeater or contact route and run the trace.</li>
-<li>Check the <strong>SNR (Signal-to-Noise Ratio)</strong> in dB for each hop:</li>
-</ol>
+<h6 class="fw-bold mb-2" style="color:#1b6b4a"><i class="bi bi-signpost-split me-2"></i>Testing your signal: Ping &amp; Trace Path</h6>
+<p class="small mb-2">MeshCore has two handy diagnostic tools to check your link without spamming a group channel:</p>
+<ul class="small mb-2">
+<li class="mb-1"><strong>Direct Ping (quick check):</strong> Add a nearby repeater to your contacts, long-press it, and tap <strong>Ping</strong>. You get two SNR readings: <strong>"There"</strong> (how cleanly the repeater heard you) and <strong>"Back"</strong> (how cleanly you heard its reply). Great for verifying a local direct link.</li>
+<li><strong>Trace Path (multi-hop <code>traceroute</code>):</strong> If a repeater sits behind another node, a direct ping will time out. Go to menu (<strong>⋮</strong>) → <strong>Tools → Trace Path</strong> (<em>Manual</em> or <em>Using Map</em>) to map the outbound and return hops and see SNR at each leg.</li>
+</ul>
 <div class="row g-2 small mb-2">
 <div class="col-md-4"><div class="p-2 bg-white rounded-2 border h-100"><strong class="text-success">+5 to +15 dB</strong><br>Strong, clean signal—good to go.</div></div>
 <div class="col-md-4"><div class="p-2 bg-white rounded-2 border h-100"><strong class="text-warning">Near 0 dB or negative</strong><br>Weak/marginal—try moving outside or higher.</div></div>
