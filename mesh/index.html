@@ -228,9 +228,25 @@ section.blk{padding:40px 0}
 <h6 class="fw-bold text-success mb-2"><i class="bi bi-tools me-1"></i>Hardware &amp; setup essentials</h6>
 <ul class="small mb-0">
 <li class="mb-1"><strong>Attach the antenna first:</strong> Never power on a LoRa radio without its 915 MHz antenna screwed on—powering up without one can damage the radio chip.</li>
-<li class="mb-1"><strong>Blank contact list at first?</strong> MeshCore stays quiet by default. Send a manual <strong>Advert</strong> in the app to announce yourself, and use <strong>Trace Path</strong> near a window or outdoors to check which repeaters hear you.</li>
+<li class="mb-1"><strong>Blank contact list at first?</strong> MeshCore stays quiet by default. Send a manual <strong>Advert</strong> in the app to announce yourself to nearby nodes.</li>
 <li><strong>Headless Bluetooth PIN:</strong> Boards without a screen usually use <code>123456</code> as the default pairing PIN. Always use the <strong>MeshCore</strong> app (not Meshtastic).</li>
 </ul>
+</div></div>
+
+<div class="card border-0 shadow-sm mb-3" style="border-left:4px solid #1b6b4a!important;background:#f4fbf7"><div class="card-body">
+<h6 class="fw-bold mb-2" style="color:#1b6b4a"><i class="bi bi-signpost-split me-2"></i>How to use Trace Path (testing your signal)</h6>
+<p class="small mb-2"><strong>Trace Path</strong> is MeshCore's version of <code>traceroute</code>. It sends a quick test packet through a repeater (or to a contact) and shows you each hop and how cleanly your radio was heard.</p>
+<ol class="small mb-2">
+<li>Open the MeshCore app → tap the menu (<strong>⋮</strong>) → <strong>Tools → Trace Path</strong> (or long-press a contact and pick <em>Path Trace</em>).</li>
+<li>Choose a repeater or contact route and run the trace.</li>
+<li>Check the <strong>SNR (Signal-to-Noise Ratio)</strong> in dB for each hop:</li>
+</ol>
+<div class="row g-2 small mb-2">
+<div class="col-md-4"><div class="p-2 bg-white rounded-2 border h-100"><strong class="text-success">+5 to +15 dB</strong><br>Strong, clean signal—good to go.</div></div>
+<div class="col-md-4"><div class="p-2 bg-white rounded-2 border h-100"><strong class="text-warning">Near 0 dB or negative</strong><br>Weak/marginal—try moving outside or higher.</div></div>
+<div class="col-md-4"><div class="p-2 bg-white rounded-2 border h-100"><strong class="text-danger">No reply</strong><br>Repeater may be blocked, out of range, or offline.</div></div>
+</div>
+<p class="small text-secondary mb-0"><strong>About path hashes:</strong> Repeaters appear as short hex IDs instead of full names to save airtime. On busy meshes like MountainWest Mesh, <strong>2-byte path hashes</strong> (4 hex digits) help prevent two repeaters from sharing the same short ID.</p>
 </div></div>
 
 <div class="alert alert-warning mt-3"><i class="bi bi-lightbulb me-1"></i><b>Tip:</b> Height helps most. Put the antenna high and clear. Repeaters on ridges extend everyone's reach.</div>
