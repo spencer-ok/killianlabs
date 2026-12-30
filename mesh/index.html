@@ -204,23 +204,34 @@ section.blk{padding:40px 0}
 </div></div>
 
 <h2 class="fw-bold mt-5 mb-1" id="tips"><i class="bi bi-lightbulb text-success me-2"></i>MeshCore pro tips</h2>
-<p class="text-secondary mb-3">A few practical habits that save headaches when you're getting started:</p>
+<p class="text-secondary mb-3">Real-world tips from MeshCore users—especially helpful for keeping smaller, lower-cost radios from filling up or buzzing non-stop:</p>
 <div class="row g-3 mb-3">
 <div class="col-md-6"><div class="card hcard"><div class="card-body">
+<h6 class="fw-bold text-success mb-2"><i class="bi bi-bell me-1"></i>Notifications &amp; noise control</h6>
 <ul class="small mb-0">
-<li class="mb-2"><strong>Attach the antenna first:</strong> Never power on a LoRa radio without its 915 MHz antenna screwed on—transmitting without one can permanently damage the radio chip.</li>
-<li class="mb-2"><strong>Don't worry if your contact list looks blank:</strong> MeshCore stays quiet by default. Send a manual <strong>Advert</strong> in the app to announce yourself and discover nearby nodes.</li>
-<li><strong>Use the MeshCore app, not Meshtastic:</strong> The two run different stacks and aren't compatible—and make sure your node is set to the MountainWest regional profile.</li>
+<li class="mb-2"><strong>Limit notifications to <code>@mentions</code>:</strong> Mute constant chatter on busy public channels so your phone only buzzes when someone directly mentions your node or sends a DM.</li>
+<li class="mb-2"><strong>Silence background advert spam:</strong> If your phone or watch buzzes constantly from distant nodes discovering you, tightening auto-add settings cuts down the noise right away.</li>
+<li><strong>Name your node clearly:</strong> Set a recognizable name (first name, handle, or callsign) so people know who to mention.</li>
 </ul>
 </div></div></div>
 <div class="col-md-6"><div class="card hcard"><div class="card-body">
+<h6 class="fw-bold text-success mb-2"><i class="bi bi-person-lines-fill me-1"></i>Contact management &amp; device storage</h6>
 <ul class="small mb-0">
-<li class="mb-2"><strong>Name your node clearly:</strong> Set a recognizable name (first name, handle, or callsign) in app settings so neighbors know who's talking.</li>
-<li class="mb-2"><strong>Test with Trace Path:</strong> Step outside or near a window and run <strong>Trace Path</strong> in the app to see which repeaters picked up your packet.</li>
-<li><strong>No screen for a Bluetooth PIN?</strong> Headless nodes without a display usually use <code>123456</code> as the default pairing PIN.</li>
+<li class="mb-2"><strong>Watch the ~350-contact limit:</strong> Smaller MeshCore radios have limited memory. Leaving auto-add wide open fills the list quickly and can overwrite older contacts.</li>
+<li class="mb-2"><strong>Turn off auto-add (or limit hops):</strong> Disable auto-adding unknown nodes—or cap it to <strong>≤ 2 hops</strong>—and add contacts manually from <em>Discovered Contacts</em>. Note: you <strong>don't</strong> need a repeater saved in your contacts for it to relay your messages!</li>
+<li><strong>Favorite important nodes &amp; prune regularly:</strong> Mark family, group admins, and key local repeaters as <strong>Favorites</strong> so they aren't purged when memory fills up, and delete stale entries periodically.</li>
 </ul>
 </div></div></div>
 </div>
+
+<div class="card border-0 shadow-sm mb-3"><div class="card-body">
+<h6 class="fw-bold text-success mb-2"><i class="bi bi-tools me-1"></i>Hardware &amp; setup essentials</h6>
+<ul class="small mb-0">
+<li class="mb-1"><strong>Attach the antenna first:</strong> Never power on a LoRa radio without its 915 MHz antenna screwed on—powering up without one can damage the radio chip.</li>
+<li class="mb-1"><strong>Blank contact list at first?</strong> MeshCore stays quiet by default. Send a manual <strong>Advert</strong> in the app to announce yourself, and use <strong>Trace Path</strong> near a window or outdoors to check which repeaters hear you.</li>
+<li><strong>Headless Bluetooth PIN:</strong> Boards without a screen usually use <code>123456</code> as the default pairing PIN. Always use the <strong>MeshCore</strong> app (not Meshtastic).</li>
+</ul>
+</div></div>
 
 <div class="alert alert-warning mt-3"><i class="bi bi-lightbulb me-1"></i><b>Tip:</b> Height helps most. Put the antenna high and clear. Repeaters on ridges extend everyone's reach.</div>
 <div class="card mt-3"><div class="card-body d-flex justify-content-between align-items-center flex-wrap gap-2">
