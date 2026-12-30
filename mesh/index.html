@@ -377,11 +377,19 @@ section.blk{padding:40px 0}
 </table></div>
 </div></div>
 
-<div class="card border-0 shadow-sm"><div class="card-body">
-<h6 class="fw-bold text-success mb-2"><i class="bi bi-tools me-1"></i>Hardware &amp; setup essentials</h6>
+<h2 class="fw-bold mb-1" id="antennas"><i class="bi bi-broadcast text-success me-2"></i>Antennas &amp; placement</h2>
+<p class="text-secondary mb-3">A good antenna and a clear spot usually beat everything else for improving range and reliability:</p>
+<div class="card border-0 shadow-sm mb-4" style="border-left:4px solid #1b6b4a!important;background:#f4fbf7"><div class="card-body">
 <ul class="small mb-0">
-<li class="mb-1"><strong>Attach the antenna first:</strong> Never power on a LoRa radio without its 915 MHz antenna screwed on—powering up without one can damage the radio chip.</li>
-<li class="mb-1"><strong>Consider upgrading the stock antenna:</strong> Some devices ship with a decent antenna, while many entry-level kits include a weak stubby one. Switching to a quality, tuned <strong>915 MHz</strong> antenna can noticeably improve range and reliability.</li>
+<li class="mb-2"><strong>Always attach the antenna first:</strong> Never power on a LoRa radio without its <strong>915 MHz</strong> antenna screwed on—powering up without one can permanently damage the radio chip.</li>
+<li class="mb-2"><strong>Upgrade weak stock antennas:</strong> Some devices ship with a decent antenna, while many entry-level kits come with a weak stubby one. Switching to a quality, tuned <strong>915 MHz</strong> antenna can noticeably improve both range and reliability.</li>
+<li><strong>Height &amp; line-of-sight win:</strong> Move away from thick walls, basements, and metal—stepping outside, getting near a window, or placing a node higher up unlocks far more reach.</li>
+</ul>
+</div></div>
+
+<div class="card border-0 shadow-sm"><div class="card-body">
+<h6 class="fw-bold text-success mb-2"><i class="bi bi-tools me-1"></i>Other setup essentials</h6>
+<ul class="small mb-0">
 <li class="mb-1"><strong>Blank contact list at first?</strong> MeshCore stays quiet by default. Send a manual <strong>Advert</strong> in the app to announce yourself to nearby nodes.</li>
 <li><strong>Headless Bluetooth PIN:</strong> Boards without a screen usually use <code>123456</code> as the default pairing PIN. Always use the <strong>MeshCore</strong> app (not Meshtastic).</li>
 </ul>
