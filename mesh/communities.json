@@ -163,9 +163,9 @@
   ],
   "lock": {
    "iter": 600000,
-   "salt": "TO1i//PbdmHojKWrY+dJSg==",
-   "iv": "kODCNWvkXkKHOYzJ",
-   "ct": "lH7J7wuQrJgvNtFnZtvxjsqE+AwFbeEQcrjSFCf8HKhytBgZSHAr5zY/jqe5MUn15NT3JsqqdhTR20bHnQhjRfcRSJs3JZBsDvkPjAHz1WYCDP9J0u8nYZA3mzJorWjzQCS7lemlbGlU0SmaJJ9LizG/KCaqdgsb2uLb7hkeI+1MmGtonGBdpMGx1VdHSTKTiiGJdvWz7mIJBS84JrvTCIA5WL0AThCsbNZM3apzMBFC0clW2L+xrgpCEmMG+4+su3yLi7quwnu0MryMf9k5FlBRXBgRTOzothmyGhOkZR9I5/HQM43H6PNaO/Uit0Ew4IIXD4LXZQiCR0y5DkBPfs+f6t9/5DvjdXCo4thiFcIchRgyCSMJ+e4ih3EzCksuilNvbzUxCgkS28zxzT+7QgWgYl9296x2Pc97LGsKRmBXiEmv3sju3JjI5XdQk9B8+t/OOwghgRYrFhfAUP1yX3+2C8HeUIhPzB8cL60ub/+1VD8fgNnaQ77QpedTEhnPvnscWuxlXBlnobKObs0vTcd0ULwwLkgjjAs0KNLQPs5TlJIiAAwmID0lLwqk5MHJdws95JF5AUyn+kgEuuc3WU1MHr041/mhrrbYVsA5PoM6WrYiWEqF+UqT/ZxDcEZtqws4cwfB+e0JkaV9JuhB+8/xs3/15vMTfCCBPrmt8jdHeqyBIw8kPPtToo67akU2/CggC27P7xsufqa8oPXCyQrRx5/9RUfXs0fcCLD8WpNxVoQT245R8w75VZyyKv2YU2E="
+   "salt": "KsoRraNnPDEzMrfAusYkiw==",
+   "iv": "nqKvuh8JP/XM6hRk",
+   "ct": "2z/gq3oXjAF2pJPEXA4A12OeDcdStdV3+zI1xAhsgG3Y1J8kQac87zNYsJjSCsvPB2B4tVKratPFw/65vXcWHUxH/rFEtDDlliFOa1XzJCg/eXVhkVA97bfB1PgLa6EzGVhknHySiCm0a2jDgFVUxW4lE2m2H4plRom9ahfguKWRL4Mt7sqv4nlZIUx4oDokRMulIM+dLJxGUKC6BkIp+r/LrGZFgZZd6TtSFg1UA52qDKsDCIW3gA2TmhlpP4yHRHQs4W9EUbYBLnPAKCxiii9HMrgGXW5PdJf2pTlMDbKriLtuVl0eBCwjgW0XDctlbf4fOm7AYLIQ5TFfrwo8ri1aF6+fzEzcLibbPdCQLzkmMJ7CKgjjv+nCvYqaOmXKUxfy+PJ5JcEjhFkQCRfAqFjYd750JEb/o2pFf4cK+MFHOK4XrC7huVc/+qMPhT9uo3jYPxHEgI8gsbN5+2EIDC6+9ZOIUPLcpfPoxeQHwOHyWX5EGu1WcX2ggJA5Gmw64DyNoHPMmUnZ8M2cgvjQjSt7fM6D40yi2MYyifg/bxVzhGbpbNl6zFQepSCHMApIUODEHJJrq++FL8NUWh9zahX6M/pOv9SulFFh+w1t+XAQLsHEss1DevYDqFWqcwTomVVXXlTPiiy8Uu2L80NYiaxWOG8av7qH+X0bcScRWilge80Z1Wh+EtqBklSx5rbyLiJsz4CvFE3pFQNml/WbgZEDxuTmNGugSUJdWJhRiULRF7W+L1KiJ0+KDTwLE5jhudrkY4zTTACEh0Enh/2vLfy55Z9jN7AqhK89xtdKyJD0OkvvkbCmi/Fxk8zQ/07EEHk/"
   }
  },
  {
@@ -178,7 +178,7 @@
    "private"
   ],
   "summary": "Family channel for staying in touch off the grid.",
-  "about": "A private family channel so we can reach each other if cell service or power goes down, and for everyday family chat and radio tests.",
+  "about": "A private family group so we can reach each other if cell service or power goes down, and for everyday family chat and radio tests.",
   "devices": [
    {
     "name": "Heltec V3",
@@ -332,9 +332,9 @@
   ],
   "lock": {
    "iter": 600000,
-   "salt": "TkGwA/5QHf1uNPCDWt3KLQ==",
-   "iv": "K/EcDp0JFhUc+5Zb",
-   "ct": "A67U8FgG0g5/4ztp1md2blQecHyqIqct17i5tzno9tT1pedztZc1+zJT1S4nmDTUnNnyr0HZyO+J1VRRHFrueKYdhg3npSC3dnak71zFVkwi6tZgoeApJtIrbXwOdzvV4MAstGKmeElWZMQWcOlWjL7+V8iHWgYb2VDOYVdMfeYFx0mR+ls1Q5PyJJc+WZUxt2qqd7nmW+sBVnixxlvhySPv38gQPLJKsx1271fllIC6xC+Q9i3WpPJQ/yDLC6Ythvw5nkQoN042smQyjJT852vJ9auNzPywnm2PT6DpT948MisDja7rtG/c+DdHuAJyVfALVs1mS2ffD0UTal+UW+eXaVBLGDW6vKA/p3JRk5m9MVgQBpJiHlrVEPj9dLKLwPcvIDOMgpMIihnfci4GHbR6JKPuwCPZPMKhYh7PIK92fxZ8lZKagN8e0V1OvhMvQG9Ns/4LBdxGjgVGb3RaWBDEkGb7qBId6RsSBgnySsCJn+jc5Tt5P6oEBVKxxwmKal1S7qDwqwVFEK2RydO+1/PVVN/WWp8kOm+loW1A9z0GMF2Wq2i01ShJMOiAkECeZ2fBLPkmPro+h2M/ZYS/HXyWnTF3DKr6jf2jAzOstF3q9tPKcs61B5xa66fkLcA1/8wrRkSHwrxw8ugJ5ZlDykt/8OkrdSRxkA=="
+   "salt": "TkoTk5A2BE+5S1DU5IfzLQ==",
+   "iv": "mSHoxrNZtaZs6C7/",
+   "ct": "mAqTBFt7sCfyfMVGnvzqbemAIMmuIGgLIao5OylkLyIkd+zVTRnQkO/1FLOS5EVvdEsghyMrYCwQwjCeXs7xoXkIpRTQ1mZndh976f8JnTgl5olUxgxdPcLPSOjwv8pb7314B7egbMNUTXU5k7pIJQxLEq95OpmmqMSwffWgNK8UrBbj6jJsEuEoY/2ViPR7p/xLv/UZDj/pBg/ytOe/Ervl8/7dlkvwi9eNKnW0/bS49G71HM6+YoocAhYVygSnr48x5f4+qPYW8FeGI2XL0Mn4xMokCANLa3TQ9mr14qez53Jg3/KgTJX67vAm4iKDX0uOerL695dDYgBASllseT+sz3VhnZtvGHJ7wjs/20A5BGX2kkKAxMKl0flDZc44G/rqb5FrZtxp9JuwI0h2jLUZzciKyiXNAEXUSLar3z1jOPnlE+wGzFMgLAhyE8oPUtq/omuLU9dpBgXsp+3TXdKAaKloT6HhJOrmJWnV35Go56idAQYrp6XBRmPsosw9MuDo1EiGgJVwdmI5yb8xonlKfqB+xyDaExZ+Csm1nwCEKDe7lf6jqR9McvWyHSSul/7CxS0NRQ3igBSWqgvdfVYOlFc+bo9qpScpEycdT9A49jN03aKCxieQkYq5t1bl8ZBeo97POmX2C9JMYF4u9PPm8o6F83Hmkw=="
   }
  },
  {
@@ -499,9 +499,178 @@
   ],
   "lock": {
    "iter": 600000,
-   "salt": "7pF0y7z7MWPETqH3lHARvw==",
-   "iv": "XNyXaPHRXtcgTI2G",
-   "ct": "nRVfbWTTtRUaTlPV1QT4ChawefAhWVsn9PVuJe1aFrqDmnFbV5aZUHxkeRjYCnCxPATnLhNBRvpoW/86hSZvtaIos8h518//ak+oP9Clxh+qjVmUWMk2djXUxykBp/KddIMrW9KoGLjj/HVuST8zPcCXX1/5ESgIuTc70lbuj9fxiYYE1pUurtuAGkIa9UpykBGHm2XHG0Vfkp/aByRP+Z5EtA7zGoqzHwS41CH1zTRiLrGkiMrOF/E6MLlOUnZ0GCJr2FPonMzL2OI2WUGbI36tw7XuOLFpy6qKwQ6tcFa4n1jqUOmMaY2uJtSKQfdYZmWOXHDxdHXPXT5YbUJ6WWFHlLI8aaJxHfk8gsPS5KTcnAv9TBRvGyWtbBfkRt3PMTie5g+yaPHjeuHHoFD3dac85WGi1kZX8iLpoGg03piIQltxPBw3ICyUfEtK3jU+30uwWdRX3+qK3mFxJjT3CCbT3LKG/Ew5QgK1vZN1qW0joc31Zpy/IGC2AyBt2Jfi5Fwngobt/6nc79ICgeuJUfPFt0LMDs6Kf4uI4EVA6plt/mNQTndoqVrQ/r2fhKbWpVVtmPVqV/gPF3N2LHgLBAlZvGKttDFWDdijz65rRZm/lZGFUEsHHmRvjsNJh98oeZ0aX4zhq4UlzC4QJgZlLvSae2uhHnruKtykS1/RaUQk71//A4TsCVPWLQGhneKEjb+vu0SRSmabTSI="
+   "salt": "HYel+Lgfxhf+FPdkqTuxMQ==",
+   "iv": "GMoqeYON65oheNO1",
+   "ct": "1eQBwAE57l+57p46dwbJxig2+7Bh6gB2xRxy2Hl8aO18Q1ADonalBy0XAOhsG3GeIBhWiGipBju5v2tU6uQCvnrW19qIIthz/wRyUC519Cu97rr/jNeDWBe2710gJpjY5ogsPEBK09GEHo0lW0DqMpEpqgCWXlbsdR+MZmefVhyWYCBgFo7g43Y1HwOh/CTYxHkROcftdvU7m5ULY0XP+D8ybrJ85tqqvjpdvKcAf2fbRtXZW22oYLFpzt8VE1Gy/o+hoxH83DEfibgKUTtP7ukF2D20Saaq7gYSU2hr8c9xG1Jp6eF7ZvSpCUfchcdDO7alGbBNoRdJ1ucoRJoVqGd+UNRpe+SMvzdmruJIRdsWNRF6wbNImrkILPZ3yPFvUhiRlS10stUlrfYrioCvZqjz+Bc3b9k2a5+ICi2aQPP+I1Edr/adM2qSqFCH55OUjJ934nA7g8pfYBV5aIaryyt/jQpR1eo5q9++cVW2su6/8zTH0I9nORq4B3ikq06Td0GjBrbrsc1mSNwaybJ82kxNV1fQLwu2LML02AAKBaDokJuS36mQIuDrgC0As/us5h853K0ZOOEWcaaFK1Rf0dZ8WQ+5W+ZGWWTS/4Zym6r+E7GsvoEyY7CUEZbN1ndIU8oJJv3W9ZK2kdorUSKdkpIHVFkHvZLUY+1n+mdBO7fO/xNnEa/mQs8VlBWiCdhMiyFipHAC7Z0ZJCM="
+  }
+ },
+ {
+  "id": "willis-family",
+  "name": "Willis Family",
+  "region": "Utah",
+  "tags": [
+   "family",
+   "willis",
+   "private"
+  ],
+  "summary": "Family channel for staying in touch off the grid.",
+  "about": "A private family group so we can reach each other if cell service or power goes down, and for everyday family chat and radio tests.",
+  "devices": [
+   {
+    "name": "Heltec V3",
+    "role": "Starter node",
+    "why": "Cheap and common. Built-in screen and Bluetooth. Good first radio for a household.",
+    "url": "https://mwmesh.com/devices.html"
+   },
+   {
+    "name": "WisMesh Pocket",
+    "role": "Pocket node",
+    "why": "Credit-card size with a built-in battery and e-ink screen. Easy to carry or keep in a go-bag.",
+    "url": "https://mwmesh.com/devices.html"
+   },
+   {
+    "name": "Wio Tracker L1 Pro",
+    "role": "Block captain node",
+    "why": "Built-in GPS, screen and battery. Ready to use out of the box.",
+    "url": "https://mwmesh.com/devices.html"
+   },
+   {
+    "name": "LilyGo T-Deck Plus",
+    "role": "No-phone option",
+    "why": "Full keyboard and touchscreen. Sends and reads messages without a phone.",
+    "url": "https://mwmesh.com/devices.html"
+   },
+   {
+    "name": "WisMesh Repeater Mini",
+    "role": "Repeater",
+    "why": "Sits in a high spot and passes messages along for everyone. Needs steady power (USB-C or solar).",
+    "url": "https://mwmesh.com/devices.html",
+    "type": "repeater"
+   },
+   {
+    "name": "SenseCAP Solar Node P1",
+    "role": "Repeater",
+    "type": "repeater",
+    "why": "Solar powered and weatherproof. Built for outdoors on a roof or pole.",
+    "url": "https://mwmesh.com/devices.html"
+   }
+  ],
+  "deviceNotes": [
+   "Buy the US 915 MHz version of any radio.",
+   "Add a tuned 915 MHz antenna for better range, especially on a repeater.",
+   "Every device on mwmesh.com's list works with MeshCore."
+  ],
+  "steps": [
+   {
+    "title": "Get a radio",
+    "text": "Pick a device from the list above, under \"Devices\", then \"Radios\"."
+   },
+   {
+    "title": "Flash MeshCore",
+    "text": "Install the firmware from Chrome or Edge.",
+    "url": "https://mwmesh.com/flash.html",
+    "label": "Open the flasher"
+   },
+   {
+    "title": "Install the companion app",
+    "text": "Get the MeshCore app for Android or iPhone, or use the web app in Chrome or Edge. Pair it with your radio by Bluetooth, or by USB on a computer.",
+    "url": "https://app.meshcore.nz/",
+    "label": "Open the web app"
+   },
+   {
+    "title": "Apply the network settings",
+    "text": "Use the Configurator, or enter the radio settings below by hand. They must match or you will hear nothing.",
+    "url": "https://mwmesh.com/settings.html",
+    "label": "Network settings"
+   },
+   {
+    "title": "Name your node",
+    "text": "Keep it short (about 12 characters). Suggested format: Name-WF, such as Mike-WF."
+   },
+   {
+    "title": "Send a test",
+    "text": "Join the #test channel and send a message to confirm you are on the mesh."
+   },
+   {
+    "title": "Add the family channel",
+    "text": "Unlock the channel info above with the family access code. Then add the channel in the app."
+   }
+  ],
+  "radio": [
+   {
+    "label": "Frequency",
+    "value": "910.525 MHz"
+   },
+   {
+    "label": "Bandwidth",
+    "value": "62.5 kHz"
+   },
+   {
+    "label": "Spreading factor",
+    "value": "SF7"
+   },
+   {
+    "label": "Coding rate",
+    "value": "CR5 (4/5)"
+   },
+   {
+    "label": "TX power",
+    "value": "22 dBm"
+   },
+   {
+    "label": "Path hash size",
+    "value": "2 bytes (firmware 1.14 or newer)"
+   }
+  ],
+  "repeaters": [
+   "Repeaters need firmware 1.14 or newer to pass 2-byte messages.",
+   "Put repeaters high with a clear view. Use steady power (USB or solar).",
+   "Set the correct time on every repeater.",
+   "Family repeaters: none listed yet. Add locations here when they go up."
+  ],
+  "helpers": [
+   {
+    "name": "Spencer",
+    "role": "Admin"
+   },
+   {
+    "name": "Richard",
+    "role": "Admin Helper"
+   }
+  ],
+  "links": [
+   {
+    "label": "mwmesh.com",
+    "url": "https://mwmesh.com/"
+   },
+   {
+    "label": "Network map",
+    "url": "https://map.mwmesh.com"
+   },
+   {
+    "label": "Discord",
+    "url": "https://discord.gg/qmeeRPkq3g"
+   }
+  ],
+  "antennas": [
+   {
+    "name": "muzi works 915 MHz Whip Antenna (17 cm)",
+    "role": "Whip antenna",
+    "price": "About $12.90",
+    "why": "Made for 915 MHz LoRa. A simple step up from a small stock antenna. Check that the connector fits your radio before you buy.",
+    "url": "https://www.amazon.com/dp/B0D7D6866W",
+    "label": "View on Amazon"
+   }
+  ],
+  "antennaNotes": [
+   "Always attach the antenna before you power on a radio. Transmitting without one can damage it.",
+   "Higher is better. Keep the antenna up and clear of metal."
+  ],
+  "lock": {
+   "iter": 600000,
+   "salt": "ypNvMpg21YYfHLbwJI3tyw==",
+   "iv": "q++AB63TrktL/lhY",
+   "ct": "m/oIj0qvIra6KqHXMUB4F/tm1tY1/lz8q8QbxEqZHmWSRuBxGfNvgLpN32+4B+RBDu+3H3fE6vfWbRw3HGt2kIt3LURWG/rTbGu1ADYiZCxTk22rCQFkEuQihnIFO+uZEXL1kgRlVdL3xpQYEdLJPokUWg/2X9OsIhADtsQTPS4UN2LBiFK93T1uQoljmioRMEAfZH055S3urdZvzNpZYpazG8jY8AVKZ3rrqQcAiE8bTtD2RxAI3qBjoVv5hQIsBgInavNhVjEmFIzCcBsDdnWwMK2cDfuQQwWcENXppJYnqPulkrRImSYkUMu04EAHh1PznmzAeZNe8wI+Ds8gOgBpdB2zKA+aBflUJsOdSej1Y65INkkCVuMBLc8DmBSiDCliBS1VRFjZP4pA5JlEAQroALg1yk4wT2fPZS+JAarwjG+lgsUT9wSE+iYjYdh+iDEDOUco0L0O+NJA7Y6O/RulELnxUhuTqY3Dfw+Cskpa7n6FtLJol475lKFs3/nBQLFhRNs="
   }
  }
 ]
