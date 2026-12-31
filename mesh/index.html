@@ -412,7 +412,8 @@ Your browser does not support video playback. <a href="video/meshcore-getting-st
 <div class="card border-0 shadow-sm mb-4" style="border-left:4px solid #1b6b4a!important;background:#f4fbf7"><div class="card-body">
 <ul class="small mb-2">
 <li class="mb-2"><strong>Easiest way — Ping (Zero Hop) from Map View:</strong> Open the <strong>Map View</strong> in the app, tap the top <strong>target icon</strong> to center the map on your current location (if you don't see any repeaters, tap the <strong>Repeater icon</strong> in the bottom-right corner—and if it's still empty, send an <strong>Advert</strong> first, explained below). Then tap a nearby repeater and run <strong>Ping (Zero Hop)</strong> for an instant read on your direct connectivity with two SNR numbers: <strong>"There"</strong> (how cleanly the repeater heard you) and <strong>"Back"</strong> (how cleanly you heard its reply).</li>
-<li><strong>Trace Path (multi-hop <code>traceroute</code>):</strong> If a repeater sits behind another node, a zero-hop ping will time out. Go to menu (<strong>⋮</strong>) → <strong>Tools → Trace Path</strong> (<em>Manual</em> or <em>Using Map</em>) to map outbound and return hops and inspect SNR at each leg.</li>
+<li class="mb-2"><strong>Trace Path (multi-hop <code>traceroute</code>):</strong> If a repeater sits behind another node, a zero-hop ping will time out. Go to menu (<strong>⋮</strong>) → <strong>Tools → Trace Path</strong> (<em>Manual</em> or <em>Using Map</em>) to map outbound and return hops and inspect SNR at each leg.</li>
+<li><strong>Heard Repeats (check any message):</strong> Long-press (hold down) on a sent or received message in the MeshCore app and tap <strong>Heard Repeats</strong>. It shows every repeater that heard and repeated that message along with its signal strength.</li>
 </ul>
 <div class="row g-2 small mb-2">
 <div class="col-md-4"><div class="p-2 bg-white rounded-2 border h-100"><strong class="text-success">+5 to +15 dB</strong><br>Strong, clean signal—good to go.</div></div>
@@ -445,6 +446,17 @@ Broadcasts locally, and <strong>every repeater that hears it rebroadcasts it</st
 </div></div>
 </div>
 <p class="small text-secondary mb-0"><strong>Rule of thumb:</strong> Use <strong>Zero Hop</strong> for nearby nodes right around you, and <strong>Flood</strong> only when you need the wider network to discover you (repeaters only re-advertise automatically every 24–48 hours, so a manual Flood helps right after setup—no need to spam it repeatedly).</p>
+</div></div>
+
+<div class="card border-0 shadow-sm mb-4" style="border-left:4px solid #1b6b4a!important;background:#f4fbf7"><div class="card-body">
+<h6 class="fw-bold mb-2" style="color:#1b6b4a"><i class="bi bi-plus-circle me-2"></i>Easy sharing in chat: the <code>+</code> button</h6>
+<p class="small mb-2">When sending a message in the MeshCore app, tap the <strong><code>+</code> icon on the left</strong> of the message box for quick one-tap sharing:</p>
+<div class="row g-2 small mb-2">
+<div class="col-md-4"><div class="p-2 bg-white rounded-2 border h-100"><strong>Your contact info</strong><br>Shows up so the other person can simply tap <strong>Add Contact</strong> to save you.</div></div>
+<div class="col-md-4"><div class="p-2 bg-white rounded-2 border h-100"><strong>Current position / Map location</strong><br>Share where you are or drop a pin from the map.</div></div>
+<div class="col-md-4"><div class="p-2 bg-white rounded-2 border h-100"><strong>Channel, contact, or quick message</strong><br>Forward a channel, another contact, or a saved quick reply.</div></div>
+</div>
+<p class="small text-secondary mb-0">This is one of the easiest ways to exchange contact details with someone you're testing with—no QR scanning or key copying needed.</p>
 </div></div>
 
 <div class="card border-0 shadow-sm mb-4"><div class="card-body">
